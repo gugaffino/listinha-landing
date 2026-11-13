@@ -24,6 +24,25 @@ export async function generateMetadata({ params }) {
 
 const posts = [
   {
+    slug: 'lista-de-compras-para-bebe',
+    tag: { pt: 'Lista de compras', en: 'Shopping List', es: 'Lista de compras' },
+    title: {
+      pt: 'Lista de compras para bebê: o que comprar primeiro',
+      en: 'Newborn Baby Registry Checklist: What to Buy First',
+      es: 'Lista de compras para el bebé: qué comprar primero',
+    },
+    description: {
+      pt: 'Lista de compras para bebê completa por categoria: quarto, higiene, roupa e alimentação. O que comprar primeiro, quanto custa e como organizar antes do parto.',
+      en: 'A complete baby registry checklist by category — nursery, hygiene, clothing, feeding. What to buy first, what it costs, and how to time it before the due date.',
+      es: 'Lista de compras para el bebé completa por categoría: cuarto, higiene, ropa y alimentación. Qué comprar primero, cuánto cuesta y cómo organizar antes del parto.',
+    },
+    img: 'https://images.pexels.com/photos/5427305/pexels-photo-5427305.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Mulher grávida cortando vegetais na cozinha enquanto o marido cozinha ao fundo',
+    date: '2026-11-13',
+    dateLabel: 'Nov 2026',
+    locales: ['pt', 'en', 'es'],
+  },
+  {
     slug: 'lista-basica-de-compras',
     tag: { pt: 'Lista de compras', en: 'Shopping List', es: 'Lista de compras' },
     title: {

@@ -12,6 +12,7 @@ const TRANSLATED_PATHS = [
 ]
 
 const BLOG_POSTS = [
+  { slug: 'lista-de-compras-para-bebe', locales: ['pt', 'en', 'es'] },
   { slug: 'lista-basica-de-compras', locales: ['pt', 'en', 'es'] },
   { slug: 'dieta-mediterranea-cardapio', locales: ['pt'] },
   { slug: 'lista-de-compras-para-casa-nova', locales: ['pt', 'en', 'es'] },

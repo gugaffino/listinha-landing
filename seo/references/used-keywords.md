@@ -1275,6 +1275,24 @@ Ao construir um cluster pra uma nova página:
 | dieta mediterrânea cardápio semanal 7 dias | (inventado) |
 | dieta mediterrânea benefícios | (inventado) |
 
+### 67. `lista de compras para bebe` → `/blog/lista-de-compras-para-bebe`
+
+- **Fonte primária:** ✓ CSV (vol 390, KD 10, Informational)
+- **Score:** 390 / 10 = 39
+- **Usada na página:** `/blog/lista-de-compras-para-bebe`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| lista de compras do bebe | ✓ CSV (vol 260, KD 14) |
+| lista de compras para recem nascido | ✓ CSV (vol 260, KD 19) |
+| lista de recem nascido o que comprar | ✓ CSV (vol 260, KD 20) |
+| lista de compras enxoval bebe | ✓ CSV (vol 210, KD 18) |
+| lista de o que comprar para o bebe | ✓ CSV (vol 210, KD 12) |
+| lista de compras para bebe enxoval | ✓ CSV (vol 170, KD 10) |
+| lista para compra de enxoval de bebe | ✓ CSV (vol 140, KD 18) |
+| lista de compras para bebê recém nascido | ✓ CSV (vol 110, KD 18) |
+
 ---
 
 ### 67. `lista de aniversário o que comprar` → `/blog/lista-de-aniversario-o-que-comprar`
