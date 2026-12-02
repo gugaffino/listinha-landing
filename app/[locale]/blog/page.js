@@ -1261,6 +1261,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'pescetariano',
+    tag: { pt: 'Organização', en: 'Organization', es: 'Organización' },
+    title: {
+      pt: 'Pescetariano: o que é, o que comer e cardápio de 7 dias',
+      en: 'Pescatarian: What It Means, What to Eat, and a 7-Day Menu',
+      es: 'Dieta pescetariana: qué es, qué comer y menú de 7 días',
+    },
+    description: {
+      pt: 'Pescetariano come peixe mas corta carne vermelha, suína e frango. Veja o que é, a diferença pra vegetariano, o que comer, o que evitar e cardápio de 7 dias.',
+      en: 'A pescatarian keeps fish but drops red meat, pork, and poultry. What it means, how it differs from vegetarian, what to eat, what to skip, and a 7-day menu.',
+      es: 'Ser pescetariano es comer pescado pero dejar la carne roja y el pollo. Qué es, en qué se diferencia del vegetariano, qué comer, qué evitar y menú de 7 días.',
+    },
+    img: 'https://images.pexels.com/photos/8352344/pexels-photo-8352344.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Display colorido de peixes e frutos do mar frescos sobre gelo em banca de mercado',
+    date: '2026-09-02',
+    dateLabel: 'Set 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

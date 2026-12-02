@@ -1296,6 +1296,25 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 68. `pescetariano` → `/blog/pescetariano`
+
+- **Fonte primária:** ✓ CSV (vol 2.900, KD 28, Informational)
+- **Score:** 2900 / 28 = 103.6
+- **Usada na página:** `/blog/pescetariano`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que é pescetariano | (inventado) |
+| dieta pescetariana o que é | (inventado) |
+| pescetariano come peixe | (inventado) |
+| cardápio pescetariano semanal | (inventado) |
+| pescetariano vs vegetariano diferença | (inventado) |
+| o que um pescetariano pode comer | (inventado) |
+| pescetariano como começar | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:
