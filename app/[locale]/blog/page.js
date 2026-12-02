@@ -1253,6 +1253,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt'],
   },
+  {
+    slug: 'o-que-e-gim',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'O que é gim: tipos, como servir e onde comprar no Brasil',
+      en: 'What Is Gin? Types, How to Serve It, and What to Buy',
+      es: 'Qué es la ginebra: tipos, cómo servirla y qué comprar',
+    },
+    description: {
+      pt: 'Gim é uma bebida destilada aromatizada com zimbro e outros botânicos. Saiba o que é, os tipos como London Dry, como servir gim-tônica e como guardar em casa.',
+      en: 'Gin is grain spirit redistilled with juniper and botanicals. What it is, the main styles like London Dry, how to build a gin and tonic, and how to store it.',
+      es: 'La ginebra es un destilado neutro redestilado con enebro y otros botánicos. Qué es, los tipos como London Dry, cómo preparar un gin tonic y cómo guardarla.',
+    },
+    img: 'https://images.pexels.com/photos/8551435/pexels-photo-8551435.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Coquetéis com toques cítricos e ervas frescas servidos em taças — estilo gim-tônica',
+    date: '2026-09-30',
+    dateLabel: 'Set 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
