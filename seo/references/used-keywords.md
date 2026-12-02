@@ -1296,6 +1296,27 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+---
+
+### 68. `alimentos alcalinos` → `/blog/alimentos-alcalinos`
+
+- **Fonte primária:** ✓ CSV (vol 2.400, KD 23, Informational)
+- **Score:** 2400 / 23 = 104.3
+- **Usada na página:** `/blog/alimentos-alcalinos`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que são alimentos alcalinos | (inventado) |
+| dieta alcalina o que é | (inventado) |
+| lista de alimentos alcalinos | (inventado) |
+| alimentos ácidos e alcalinos diferença | (inventado) |
+| tabela de ph dos alimentos | (inventado) |
+| dieta alcalina funciona | (inventado) |
+| alimentos alcalinos para incluir na alimentação | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:

@@ -1261,6 +1261,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'alimentos-alcalinos',
+    tag: { pt: 'Alimentação', en: 'Nutrition', es: 'Alimentación' },
+    title: {
+      pt: 'Alimentos alcalinos: lista completa e o que a ciência diz',
+      en: 'Alkaline Foods: The Full List and What Science Actually Says',
+      es: 'Alimentos alcalinos: la lista completa y qué dice la ciencia',
+    },
+    description: {
+      pt: 'Alimentos alcalinos aparecem em toda dieta da moda. Veja a lista completa por categoria, a diferença pros alimentos ácidos e o que a ciência realmente comprova.',
+      en: 'Alkaline foods show up in every trendy diet. See the full list by category, how it differs from acidic foods, and what the research actually backs up.',
+      es: 'Los alimentos alcalinos aparecen en toda dieta de moda. Mira la lista completa por categoría, la diferencia con los ácidos y qué comprueba realmente la ciencia.',
+    },
+    img: 'https://images.pexels.com/photos/37321079/pexels-photo-37321079.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Variedade colorida de vegetais frescos em feira — folhas, legumes e raízes alcalinas',
+    date: '2026-09-04',
+    dateLabel: 'Set 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
