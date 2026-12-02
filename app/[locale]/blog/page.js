@@ -1261,6 +1261,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'chalota',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'Chalota: o que é, a diferença pra cebola e como usar',
+      en: 'Shallots: What They Are, and How They Differ From Onions',
+      es: 'Chalote: qué es y en qué se diferencia de la cebolla',
+    },
+    description: {
+      pt: 'Chalota é uma hortaliça da família da cebola, com sabor mais suave e doce. Veja a diferença pra cebola comum, os benefícios, como usar e onde comprar no Brasil.',
+      en: 'Shallots are a milder, sweeter cousin of the onion that cost more and cook faster. See how they differ from onions and scallions, and when to actually use one.',
+      es: 'El chalote es un pariente de la cebolla, más suave, dulce y bastante más caro. Cómo se diferencia de la cebolla y el cebollín, y cuándo usarlo de verdad.',
+    },
+    img: 'https://images.pexels.com/photos/37321079/pexels-photo-37321079.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Hortaliças frescas variadas expostas em banca de feira — mesma família de vegetais da chalota',
+    date: '2026-09-14',
+    dateLabel: 'Set 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

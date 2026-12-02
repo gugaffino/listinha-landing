@@ -1296,6 +1296,25 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 68. `chalota` → `/blog/chalota`
+
+- **Fonte primária:** ✓ CSV (vol 4.400, KD 36, Informational)
+- **Score:** 4400 / 36 = 122.2
+- **Usada na página:** `/blog/chalota`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| chalota o que é | (inventado) |
+| chalota é a mesma coisa que cebola | (inventado) |
+| diferença chalota e cebola roxa | (inventado) |
+| chalota como usar na cozinha | (inventado) |
+| chalota onde comprar no brasil | (inventado) |
+| chalota substituto na receita | (inventado) |
+| chalota como guardar | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:
