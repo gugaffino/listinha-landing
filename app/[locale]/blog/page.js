@@ -1253,6 +1253,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt'],
   },
+  {
+    slug: 'cardapio-jejum-intermitente',
+    tag: { pt: 'Organização', en: 'Organization', es: 'Organización' },
+    title: {
+      pt: 'Cardápio de jejum intermitente: guia prático de 7 dias',
+      en: 'Intermittent Fasting Meal Plan: A Real 7-Day Guide',
+      es: 'Menú de ayuno intermitente: guía práctica de 7 días',
+    },
+    description: {
+      pt: 'Cardápio de jejum intermitente pra quem cozinha em casa: o que comer na janela de 8h, o que evitar, exemplo de 7 dias e lista de compras pronta pra copiar.',
+      en: 'An intermittent fasting meal plan for people who actually cook: what to eat in the 8-hour window, what to skip, a 7-day plan, and a ready shopping list.',
+      es: 'Menú de ayuno intermitente para quien cocina en casa: qué comer en la ventana de 8 horas, qué evitar, plan de 7 días y una lista de compras para copiar.',
+    },
+    img: 'https://images.pexels.com/photos/1640775/pexels-photo-1640775.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Potes de vidro com milho, azeitonas, tomate e lentilhas organizados para as refeições da semana',
+    date: '2026-09-28',
+    dateLabel: 'Set 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
