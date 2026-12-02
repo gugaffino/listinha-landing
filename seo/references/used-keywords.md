@@ -1296,6 +1296,25 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 68. `cardapio jejum intermitente` → `/blog/cardapio-jejum-intermitente`
+
+- **Fonte primária:** ✓ CSV (vol 1.900, KD 22, Informational)
+- **Score:** 1900 / 22 = 86.4
+- **Usada na página:** `/blog/cardapio-jejum-intermitente`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| jejum intermitente o que é | (inventado) |
+| jejum intermitente 16x8 cardápio | (inventado) |
+| jejum intermitente o que comer | (inventado) |
+| cardápio jejum intermitente 16 8 | (inventado) |
+| jejum intermitente para iniciantes cardápio | (inventado) |
+| jejum intermitente café da manhã ou não | (inventado) |
+| jejum intermitente quebra jejum o que comer | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:

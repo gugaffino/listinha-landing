@@ -1261,6 +1261,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'cardapio-jejum-intermitente',
+    tag: { pt: 'Organização', en: 'Organization', es: 'Organización' },
+    title: {
+      pt: 'Cardápio de jejum intermitente: o que comer no 16:8',
+      en: 'Intermittent Fasting Meal Plan: What to Eat on 16:8',
+      es: 'Menú de ayuno intermitente 16:8: qué comer en la ventana',
+    },
+    description: {
+      pt: 'Cardápio de jejum intermitente pro protocolo 16:8: o que comer na janela alimentar, exemplo de um dia inteiro e como montar a lista de compras da semana.',
+      en: "A 16:8 intermittent fasting meal plan: what to eat in the eating window, a full sample day, and how to build the week's grocery list so nothing runs out.",
+      es: 'Menú de ayuno intermitente 16:8: qué comer en la ventana de alimentación, un día completo de ejemplo y cómo armar la lista de compras de toda la semana.',
+    },
+    img: 'https://images.pexels.com/photos/1640771/pexels-photo-1640771.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Marmitas coloridas com grão-de-bico, falafel, arroz e vegetais para a janela alimentar do jejum intermitente',
+    date: '2026-09-18',
+    dateLabel: 'Set 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
