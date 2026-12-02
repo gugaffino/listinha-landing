@@ -1261,6 +1261,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'o-que-e-alcachofra',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'O que é alcachofra: benefícios, como preparar e guardar',
+      en: 'Artichoke 101: What It Is, the Heart, and How to Cook It',
+      es: 'Qué es la alcachofa: beneficios, cómo prepararla y guardarla',
+    },
+    description: {
+      pt: 'Alcachofra é a flor comestível que vira coração, conserva e chá. Saiba o que é, para que serve a cinarina, como preparar sem errar e onde comprar no Brasil.',
+      en: 'Artichoke is the edible flower bud behind the heart, jarred artichokes, and artichoke dip. What cynarin actually does, how to cook a whole one, and how to store it.',
+      es: 'La alcachofa es la flor comestible detrás del corazón, la conserva y el té. Qué es, para qué sirve la cinarina, cómo prepararla sin errores y cómo guardarla.',
+    },
+    img: 'https://images.pexels.com/photos/7511806/pexels-photo-7511806.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Alcachofras frescas empilhadas em bandeja de feira',
+    date: '2026-09-16',
+    dateLabel: 'Set 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

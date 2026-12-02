@@ -1296,6 +1296,26 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 68. `o que é alcachofra` → `/blog/o-que-e-alcachofra`
+
+- **Fonte primária:** ✓ CSV (vol 1.900, KD 21, Informational)
+- **Score:** 1900 / 21 = 90.5
+- **Usada na página:** `/blog/o-que-e-alcachofra`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| alcachofra o que é | (inventado) |
+| alcachofra benefícios | (inventado) |
+| alcachofra para que serve | (inventado) |
+| alcachofra como cozinhar | (inventado) |
+| coração de alcachofra | (inventado) |
+| alcachofra em conserva | (inventado) |
+| alcachofra onde comprar | (inventado) |
+| chá de alcachofra para que serve | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:
