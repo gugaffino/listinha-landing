@@ -1315,6 +1315,26 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 69. `lista de compras para 2 pessoas` → `/blog/lista-de-compras-para-2-pessoas`
+
+- **Fonte primária:** ✓ CSV (vol 260, KD 16, Informational)
+- **Score:** 260 / 16 = 16.25
+- **Usada na página:** `/blog/lista-de-compras-para-2-pessoas`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| lista de compras 2 pessoas | ✓ CSV (vol 210, KD 15) |
+| lista de compras para duas pessoas | ✓ CSV (vol 210, KD 13) |
+| lista de compras mercado para 2 pessoas | ✓ CSV (vol 260, KD 22) |
+| lista de compras supermercado completa para 2 pessoas | ✓ CSV (vol 210, KD 11) |
+| lista de compras para casal | ✓ CSV (vol 480, KD 17) |
+| lista de compras para um casal | ✓ CSV (vol 390, KD 14) |
+| lista de compras do mês para 2 pessoas quantidade | ✓ CSV (vol 170, KD 12) |
+| quanto gastar no mercado para 2 pessoas | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:

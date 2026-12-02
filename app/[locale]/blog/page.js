@@ -1272,6 +1272,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'lista-de-compras-para-2-pessoas',
+    tag: { pt: 'Lista de compras', en: 'Shopping List', es: 'Lista de compras' },
+    title: {
+      pt: 'Lista de compras para 2 pessoas: guia e quanto gastar',
+      en: 'Grocery List for 2 People: Quantities and Monthly Cost',
+      es: 'Lista de compras para 2 personas: cantidades y gasto mensual',
+    },
+    description: {
+      pt: 'Lista de compras para 2 pessoas com a quantidade certa por categoria, o que comprar uma vez por mês, quanto custa e como parar de jogar comida fora toda semana.',
+      en: 'A grocery list for 2 people needs its own math, not a family list cut in half. What to buy by category, monthly cost estimates, and how to stop wasting food.',
+      es: 'Lista de compras para 2 personas con la cantidad justa por categoría, qué comprar una vez al mes, cuánto cuesta y cómo dejar de tirar comida cada semana.',
+    },
+    img: 'https://images.pexels.com/photos/8845104/pexels-photo-8845104.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Mulher escrevendo lista de compras à mão na bancada da cozinha',
+    date: '2026-09-11',
+    dateLabel: 'Set 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
