@@ -1315,6 +1315,155 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 69. `gim` → `/blog/o-que-e-gim`
+
+- **Status:** RESERVADA. Post já escrito na branch `recuperado/o-que-e-gim`, aguardando publicação. Não escrever de novo
+
+- **Fonte primária:** ✓ CSV (vol 18.100, KD 30, Informational + Transactional)
+- **Score:** 18100 / 30 = 603.3
+- **Usada na página:** `/blog/o-que-e-gim`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que é gim | (inventado) |
+| gim para que serve | (inventado) |
+| tipos de gim | (inventado) |
+| gim tônica como fazer | (inventado) |
+| gim ou vodka diferença | (inventado) |
+| gim onde comprar | (inventado) |
+| gim nacional brasileiro | (inventado) |
+
+---
+
+### 70. `lista de compras para casal` → `/blog/lista-de-compras-para-casal`
+
+- **Status:** RESERVADA. Post já escrito na branch `recuperado/lista-de-compras-para-casal`, aguardando publicação. Não escrever de novo
+
+- **Fonte primária:** ✓ CSV (vol 480, KD 17, Informational)
+- **Score:** 480 / 17 = 28.2
+- **Usada na página:** `/blog/lista-de-compras-para-casal`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| lista de compras para um casal | ✓ CSV (vol 390, KD 14) |
+| lista de compras casal | ✓ CSV (vol 320, KD 24) |
+| lista de compras para 2 pessoas | ✓ CSV (vol 260, KD 16) |
+| lista de compras do mês para casal | ✓ CSV (vol 260, KD 11) |
+| lista de compras 2 pessoas | ✓ CSV (vol 210, KD 15) |
+| lista de compras para duas pessoas | ✓ CSV (vol 210, KD 13) |
+| casal lista de compras supermercado | ✓ CSV (vol 170, KD 20) |
+| lista de mercado para casal | ✓ CSV (vol 140, KD 6) |
+
+---
+
+### 71. `organizar geladeira` → `/blog/organizar-geladeira`
+
+- **Status:** RESERVADA. Post já escrito na branch `recuperado/organizar-geladeira`, aguardando publicação. Não escrever de novo
+
+- **Fonte primária:** ✓ CSV (vol 880, KD 19, Score = 46.3, Informational)
+- **Usada na página:** `/blog/organizar-geladeira`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| como organizar geladeira | ✓ CSV (vol 880, KD 20) |
+| geladeira organizada | ✓ CSV (vol 1.000, KD 29) |
+| organizando geladeira | ✓ CSV (vol 390, KD 29) |
+| organização de geladeira | ✓ CSV (vol 390, KD 23) |
+| como organizar a geladeira | ✓ CSV (vol 320, KD 21) |
+| ideias para organizar geladeira | ✓ CSV (vol 140, KD 12) |
+| geladeira organizada por dentro | ✓ CSV (vol 140, KD 19) |
+| como arrumar geladeira | ✓ CSV (vol 110, KD 17) |
+
+---
+
+### 72. `pescetariano` → `/blog/pescetariano`
+
+- **Status:** RESERVADA. Post já escrito na branch `recuperado/pescetariano`, aguardando publicação. Não escrever de novo
+
+- **Fonte primária:** ✓ CSV (vol 2.900, KD 28, Informational)
+- **Score:** 2900 / 28 = 103.6
+- **Usada na página:** `/blog/pescetariano`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que é pescetariano | (inventado) |
+| dieta pescetariana o que é | (inventado) |
+| pescetariano come peixe | (inventado) |
+| cardápio pescetariano semanal | (inventado) |
+| pescetariano vs vegetariano diferença | (inventado) |
+| o que um pescetariano pode comer | (inventado) |
+| pescetariano como começar | (inventado) |
+
+---
+
+### 73. `cardapio jejum intermitente` → `/blog/cardapio-jejum-intermitente`
+
+- **Status:** RESERVADA. Post já escrito na branch `recuperado/cardapio-jejum-intermitente`, aguardando publicação. Não escrever de novo
+
+- **Fonte primária:** ✓ CSV (vol 1.900, KD 22, Informational)
+- **Score:** 1900 / 22 = 86.4
+- **Usada na página:** `/blog/cardapio-jejum-intermitente`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| jejum intermitente o que comer | (inventado) |
+| cardápio jejum intermitente 16x8 | (inventado) |
+| cardápio jejum intermitente 7 dias | (inventado) |
+| jejum intermitente cardápio para iniciantes | (inventado) |
+| o que quebra o jejum intermitente | (inventado) |
+| jejum intermitente lista de compras | (inventado) |
+| janela de alimentação o que comer | (inventado) |
+
+---
+
+### 74. `alimentos alcalinos` → `/blog/alimentos-alcalinos`
+
+- **Status:** RESERVADA. Post já escrito na branch `recuperado/alimentos-alcalinos`, aguardando publicação. Não escrever de novo
+
+- **Fonte primária:** ✓ CSV (vol 2.400, KD 23, Informational)
+- **Score:** 2400 / 23 = 104.3
+- **Usada na página:** `/blog/alimentos-alcalinos`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que são alimentos alcalinos | (inventado) |
+| dieta alcalina o que é | (inventado) |
+| lista de alimentos alcalinos | (inventado) |
+| alimentos ácidos e alcalinos diferença | (inventado) |
+| tabela de ph dos alimentos | (inventado) |
+| dieta alcalina funciona | (inventado) |
+| alimentos alcalinos para incluir na alimentação | (inventado) |
+
+---
+
+### 75. `lista de compras para 2 pessoas` → `/blog/lista-de-compras-para-2-pessoas`
+
+- **Status:** RESERVADA. Mesma busca do post de casal, não publicar nem escrever de novo. Texto na branch `recuperado/lista-de-compras-para-2-pessoas`
+
+- **Fonte primária:** ✓ CSV (vol 260, KD 16, Informational)
+- **Score:** 260 / 16 = 16.25
+- **Usada na página:** `/blog/lista-de-compras-para-2-pessoas`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| lista de compras 2 pessoas | ✓ CSV (vol 210, KD 15) |
+| lista de compras para duas pessoas | ✓ CSV (vol 210, KD 13) |
+| lista de compras mercado para 2 pessoas | ✓ CSV (vol 260, KD 22) |
+| lista de compras supermercado completa para 2 pessoas | ✓ CSV (vol 210, KD 11) |
+| lista de compras para casal | ✓ CSV (vol 480, KD 17) |
+| lista de compras para um casal | ✓ CSV (vol 390, KD 14) |
+| lista de compras do mês para 2 pessoas quantidade | ✓ CSV (vol 170, KD 12) |
+| quanto gastar no mercado para 2 pessoas | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:
@@ -1323,7 +1472,6 @@ Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda 
 |---|---|---|---|
 | lista de compras saudavel | 590 | 12 | Informational |
 | lista de compras para casa nova | 880 | 16 | Informational |
-| lista de compras para 2 pessoas | 260 | 16 | Informational |
 | lista de compras hortifruti | 110 | 13 | Informational |
 | lista de compras limpeza | 140 | 17 | Informational |
 | o que comprar no mercado | 320 | 20 | Informational |
