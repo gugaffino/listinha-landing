@@ -1261,6 +1261,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'o-que-e-gim',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'O que é gim: tipos, como beber e como guardar em casa',
+      en: 'What Is Gin: Types, How to Drink It, and How to Store It',
+      es: 'Qué es la ginebra: tipos, cómo tomarla y cómo guardarla',
+    },
+    description: {
+      pt: 'Gim é destilado aromatizado com zimbro, base da gim-tônica. Veja os tipos, a diferença com a vodka, como usar na cozinha e como comprar e guardar bem.',
+      en: 'Gin is a juniper-flavored spirit behind the gin and tonic. See the main styles, how it differs from vodka, how to cook with it, and how to buy and store it.',
+      es: 'La ginebra es un destilado con enebro, base del gin tonic. Mira los tipos, la diferencia con el vodka, cómo cocinar con ella y cómo comprarla y guardarla.',
+    },
+    img: 'https://images.pexels.com/photos/8551435/pexels-photo-8551435.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Coquetéis de gim guarnecidos com limão sobre balcão de bar',
+    date: '2026-09-09',
+    dateLabel: 'Set 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

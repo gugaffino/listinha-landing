@@ -51,6 +51,7 @@ const BLOG_POSTS = [
   { slug: 'espinafre-beneficios', locales: ['pt', 'en', 'es'] },
   { slug: 'feijao-preto-beneficios', locales: ['pt', 'en', 'es'] },
   { slug: 'frutas-citricas', locales: ['pt', 'en', 'es'] },
+  { slug: 'o-que-e-gim', locales: ['pt', 'en', 'es'] },
   { slug: 'kiwi-beneficios', locales: ['pt', 'en', 'es'] },
   { slug: 'lista-de-compras-mercado', locales: ['pt', 'en', 'es'] },
   { slug: 'lista-de-compras-saudavel', locales: ['pt', 'en', 'es'] },

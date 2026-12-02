@@ -1296,6 +1296,25 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 68. `gim` → `/blog/o-que-e-gim`
+
+- **Fonte primária:** ✓ CSV (vol 18.100, KD 30, Informational + Transactional)
+- **Score:** 18100 / 30 = 603.3
+- **Usada na página:** `/blog/o-que-e-gim`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que é gim | (inventado) |
+| gim para que serve | (inventado) |
+| tipos de gim | (inventado) |
+| gim tônica como fazer | (inventado) |
+| gim ou vodka diferença | (inventado) |
+| gim onde comprar | (inventado) |
+| gim nacional brasileiro | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:
