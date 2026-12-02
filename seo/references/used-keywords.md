@@ -1296,6 +1296,25 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 68. `o que é natas` → `/blog/o-que-e-natas`
+
+- **Fonte primária:** ✓ CSV (vol 2.400, KD 19, Informational)
+- **Score:** 2400 / 19 = 126.3
+- **Usada na página:** `/blog/o-que-e-natas`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que é nata | ✓ CSV (vol 1.900, KD 26) |
+| o que e creme de leite fresco | ✓ CSV (vol 720, KD 21) |
+| natas é a mesma coisa que creme de leite | (inventado) |
+| diferença entre nata e chantilly | (inventado) |
+| como fazer natas em casa | (inventado) |
+| onde comprar natas no brasil | (inventado) |
+| natas para bater e virar manteiga | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:

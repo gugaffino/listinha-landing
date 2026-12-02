@@ -1253,6 +1253,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt'],
   },
+  {
+    slug: 'o-que-e-natas',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'O que é natas: diferença do creme de leite e tipos',
+      en: "Heavy Cream vs. Double Cream: What's the Real Difference",
+      es: 'Nata o crema de leche: la diferencia real y cómo usarla',
+    },
+    description: {
+      pt: 'Natas é como Portugal chama o creme de leite fresco. Veja a diferença do creme de caixinha, os tipos que existem, como usar na cozinha e como guardar.',
+      en: 'Heavy cream, whipping cream, double cream: the fat percentages that actually matter, which one whips, and how to use, buy, and store cream without guessing.',
+      es: 'Nata es como España llama a la crema de leche fresca. La diferencia con la crema espesa de Latinoamérica, los tipos que existen y cómo usarla en la cocina.',
+    },
+    img: 'https://images.pexels.com/photos/37377279/pexels-photo-37377279.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Mesa rústica com pão, queijo, ovo, leite e cottage cheese — produtos lácteos variados',
+    date: '2026-09-21',
+    dateLabel: 'Set 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
