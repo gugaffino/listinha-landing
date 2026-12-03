@@ -1272,6 +1272,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'o-que-e-nata',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'O que é nata: diferença do creme de leite e como usar',
+      en: 'Heavy Cream: What It Is and How It Differs From Light Cream',
+      es: 'Crema de leche: en qué se diferencia de la media crema',
+    },
+    description: {
+      pt: 'Nata é o laticínio mais gordo da geladeira, com mais de 45% de gordura. Veja a diferença do creme de leite, como fazer nata em casa e usar em receitas.',
+      en: 'Heavy cream is the richest dairy cream, at 36-40% fat. See how it compares to double cream, half-and-half, and boxed cooking cream, and how to use it.',
+      es: 'La crema para batir tiene más grasa que la media crema y no necesita espesante. Conoce la diferencia real, cómo hacerla en casa y usarla en la cocina.',
+    },
+    img: 'https://images.pexels.com/photos/37377279/pexels-photo-37377279.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Mesa de madeira com pão, queijo, leite e ovos — ingredientes de laticínios',
+    date: '2026-11-25',
+    dateLabel: 'Nov 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

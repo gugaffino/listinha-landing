@@ -1464,6 +1464,24 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 76. `o que é nata` → `/blog/o-que-e-nata`
+
+- **Status:** RESERVADA. Não publicada no master ainda — texto na branch `recuperado/o-que-e-nata`.
+
+- **Fonte primária:** ✓ CSV (vol 1.900, KD 26, Informational)
+- **Score:** 1900 / 26 = 73.1
+- **Usada na página:** `/blog/o-que-e-nata`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que é natas | ✓ CSV (vol 2.400, KD 19) |
+| nata é a mesma coisa que creme de leite fresco | (inventado) |
+| como fazer nata em casa | (inventado) |
+| diferença entre nata e chantilly | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:
