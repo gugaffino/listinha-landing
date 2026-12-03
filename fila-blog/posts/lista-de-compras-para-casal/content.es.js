@@ -45,7 +45,7 @@ export const faqSchema = {
       name: '¿Cuánto gasta una pareja en el supermercado al mes?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'En América Latina, los hogares destinan en promedio entre 25% y 35% de sus ingresos a la alimentación, según cifras regionales de CEPAL y FAO. El monto exacto varía según el país y su moneda, pero el porcentaje se mantiene como referencia. Cocinar en casa versus pedir delivery, y comprar con o sin lista, mueven bastante esa cifra.',
+        text: 'No hay una cifra única: el gasto cambia mucho según el país, la ciudad y la moneda. Anota lo que gastan el primer mes y úsalo como referencia. Cocinar en casa versus pedir delivery, y comprar con o sin lista, mueven bastante esa cifra.',
       },
     },
     {
@@ -194,7 +194,7 @@ export default function ListaCasalEs() {
             <p>
               Una <strong>lista de compras para pareja</strong> separa lo que compras cada semana (frutas y verduras, carne fresca, pan, lácteos) de lo que compras una vez al mes (arroz, frijoles, aceite, limpieza).
               La regla práctica es comprar productos perecederos para 4-5 días, no para la semana completa — en cantidad para dos personas, un paquete "tamaño familiar" se echa a perder antes de terminarse.
-              Un hogar de dos personas destina en promedio entre <strong>25% y 35% de sus ingresos</strong> a la comida, según cifras regionales de CEPAL y FAO.
+              Cuánto gasta una pareja en comida cambia mucho según el país; el primer mes anotado es la mejor referencia.
             </p>
           </div>
 
@@ -291,7 +291,7 @@ export default function ListaCasalEs() {
           <h2 id="cuanto-cuesta">Cuánto cuesta al mes</h2>
 
           <p>
-            En América Latina, los hogares destinan en promedio entre <strong>25% y 35% de sus ingresos</strong> a la alimentación, según cifras regionales de CEPAL y FAO. El monto exacto en moneda local varía mucho según el país, pero ese porcentaje se mantiene como referencia útil para comparar el gasto propio.
+            No hay una cifra única para parejas: el gasto cambia mucho según el país, la ciudad y la moneda. La referencia más útil es la propia: anoten lo que gastan el primer mes y comparen a partir de ahí.
           </p>
           <p>
             Un dato que pesa en esa cuenta: ir al supermercado sin lista suele elevar el gasto por visita de forma notable, casi siempre por productos que nadie tenía planeado comprar y que terminan en el carrito por impulso. A lo largo de un año, esa diferencia representa una parte considerable del presupuesto de comida de un hogar de dos personas. Organizar la <a href="/es/blog/lista-de-compras-mercado">lista por categoría</a> antes de salir de casa ya reduce buena parte de eso.
@@ -332,7 +332,7 @@ export default function ListaCasalEs() {
           <h2 id="desperdicio" className="img-above">Errores que hacen que sobre (y se dañe) la comida</h2>
 
           <p>
-            La FAO estima que en América Latina y el Caribe se pierde o desperdicia cerca del 15% de los alimentos en las etapas de venta y consumo doméstico. Para una pareja, ese desperdicio se traduce en una parte nada despreciable del presupuesto de comida cada año — poco a poco, no de golpe.
+            En casa, la comida comprada de más suele terminar en la basura. Para una pareja, ese desperdicio se traduce en una parte nada despreciable del presupuesto de comida cada año — poco a poco, no de golpe.
           </p>
           <p>
             <strong>Error 1: comprar el tamaño familiar pensando que sale más barato.</strong> Sale más barato por gramo, no por lo que realmente termina en el plato. Si la mitad se echa a perder antes de usarse, el precio por gramo dejó de importar.
@@ -353,7 +353,7 @@ export default function ListaCasalEs() {
             <li className="faq-item">
               <p className="faq-q">¿Cuánto gasta una pareja en el supermercado al mes?</p>
               <p className="faq-a">
-                En promedio, entre 25% y 35% de los ingresos del hogar, según cifras regionales de CEPAL y FAO. El monto exacto varía según el país, pero cocinar en casa versus pedir delivery, y comprar con lista, mueven bastante esa cifra.
+                No hay una cifra única, porque cambia según el país y la ciudad; cocinar en casa versus pedir delivery, y comprar con lista, mueven bastante esa cifra.
               </p>
             </li>
             <li className="faq-item">

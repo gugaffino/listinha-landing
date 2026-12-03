@@ -61,7 +61,7 @@ export const faqSchema = {
       name: 'Is intermittent fasting safe for everyone?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'No. Pregnant people, anyone with a history of disordered eating, and people on insulin or other medications timed around meals should not start intermittent fasting without medical or nutritional guidance. Beyond those cases, it is still worth checking with a professional before changing your eating schedule.',
+        text: 'No. Pregnant or breastfeeding people, anyone under 18, people with diabetes or a history of disordered eating, and people on insulin or other medications timed around meals should not start intermittent fasting without medical or nutritional guidance. Beyond those cases, it is still worth checking with a professional before changing your eating schedule.',
       },
     },
     {
@@ -384,7 +384,7 @@ export default function IntermittentFastingMealPlanEn() {
           <ul className="item-list">
             <li>Coffee with milk, cream, or sugar</li>
             <li>Fruit juice, even without added sugar</li>
-            <li>Soda — diet included</li>
+            <li>Regular soda (diet soda has almost no calories, but many protocols cut it too)</li>
             <li>Sugared gum</li>
             <li>Anything you ate while telling yourself &quot;it&apos;s just a bite&quot;</li>
           </ul>
@@ -567,8 +567,7 @@ export default function IntermittentFastingMealPlanEn() {
               <div className="tip-body">
                 <strong>Confusing thirst with hunger</strong>
                 <span>
-                  A good chunk of the hunger in the early hours of a fast is dehydration in
-                  disguise. A glass of water solves more of it than you&apos;d expect.
+                  Some of the hunger in the early hours of a fast may just be thirst. A glass of water solves more of it than you&apos;d expect.
                 </span>
               </div>
             </li>
@@ -656,8 +655,7 @@ export default function IntermittentFastingMealPlanEn() {
             <li className="faq-item">
               <p className="faq-q">Is intermittent fasting safe for everyone?</p>
               <p className="faq-a">
-                No. <strong>Pregnant people, anyone with a history of disordered eating</strong>,
-                and people on insulin or other medications timed around meals should not start
+                No. <strong>Pregnant or breastfeeding people, anyone under 18, people with diabetes or a history of disordered eating</strong>, and people on insulin or other medications timed around meals should not start
                 without medical or nutritional guidance.
               </p>
             </li>

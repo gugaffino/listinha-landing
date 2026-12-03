@@ -93,7 +93,7 @@ export const faqSchema = {
       name: 'Geladeira organizada realmente economiza dinheiro?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Sim, de forma direta. Quando você enxerga o que tem, compra menos duplicado e usa mais antes de estragar. No Brasil, o desperdício de comida em casa custa em média R$ 1.000 a R$ 1.400 por domicílio ao ano — boa parte é item esquecido no fundo da prateleira até passar do ponto.',
+        text: 'Sim, de forma direta. Quando você enxerga o que tem, compra menos duplicado e usa mais antes de estragar. As famílias brasileiras desperdiçam, em média, cerca de 129 kg de comida por ano, segundo pesquisa da Embrapa com a FGV.',
       },
     },
   ],
@@ -194,7 +194,7 @@ export default function OrganizarGeladeiraPt() {
             <p>
               <strong>Organizar geladeira</strong> funciona quando você separa por temperatura, não por espaço livre.
               As prateleiras de cima e a porta são as partes mais quentes — reservadas pra molhos, condimentos e sobras de vida curta.
-              As prateleiras de baixo são as mais frias — reservadas pra carne, peixe e laticínios, que precisam de mais frio pra durar.
+              As prateleiras de baixo são as mais frias — reservadas pra carne, peixe e frango, que precisam de mais frio pra durar.
             </p>
           </div>
 
@@ -231,10 +231,10 @@ export default function OrganizarGeladeiraPt() {
             Você já abriu a geladeira sabendo que tinha alface, remexeu três prateleiras e desistiu. Duas semanas depois, achou a alface — líquida, no fundo da gaveta. Isso não é falta de sorte. É geladeira sem sistema.
           </p>
           <p>
-            O Brasil desperdiça cerca de 46 milhões de toneladas de alimento por ano, e cerca de um terço desse volume acontece dentro de casa, não na cadeia de produção (FAO). A causa mais comum não é comida estragada por acidente — é item comprado sem plano de uso, esquecido atrás de outro na prateleira errada.
+            As famílias brasileiras desperdiçam, em média, cerca de 129 kg de comida por ano, uns 41 kg por pessoa, segundo pesquisa da Embrapa com a FGV. A causa mais comum não é comida estragada por acidente — é item comprado sem plano de uso, esquecido atrás de outro na prateleira errada.
           </p>
           <p>
-            Em número que cabe no bolso: o desperdício doméstico custa em média R$ 1.000 a R$ 1.400 por ano em cada casa. Isso é dinheiro jogado fora em coisa que já foi paga e nunca chegou ao prato. Organizar por zona de temperatura resolve boa parte disso, porque o alimento certo no lugar certo dura mais e fica visível.
+            No bolso, isso é dinheiro jogado fora em coisa que já foi paga e nunca chegou ao prato. Organizar por zona de temperatura resolve boa parte disso, porque o alimento certo no lugar certo dura mais e fica visível.
           </p>
 
           {/* ANTES DE ORGANIZAR */}
@@ -325,7 +325,7 @@ export default function OrganizarGeladeiraPt() {
           </p>
           <ul className="item-list">
             <li><strong>Lotar demais:</strong> ar frio precisa circular. Geladeira empilhada até o teto vira zona morna no meio, mesmo com o termostato regulado direito.</li>
-            <li><strong>Guardar comida quente:</strong> panela recém-saída do fogo esquenta tudo ao redor e força o compressor a trabalhar mais. Espere esfriar até a temperatura ambiente antes de guardar.</li>
+            <li><strong>Guardar comida quente:</strong> panela recém-saída do fogo esquenta tudo ao redor e força o compressor a trabalhar mais. Espere só o vapor baixar e guarde em potes rasos: comida pronta não deve passar de 2 horas fora da geladeira.</li>
             <li><strong>Deixar tudo visível só na frente:</strong> se o item novo sempre vai pra frente e o velho fica escondido atrás, ele só reaparece quando já não presta.</li>
             <li><strong>Ovo na porta:</strong> é a parte mais quente e instável — apesar do compartimento de fábrica sugerir o contrário.</li>
           </ul>
@@ -375,7 +375,7 @@ export default function OrganizarGeladeiraPt() {
             <li className="faq-item">
               <p className="faq-q">Geladeira organizada realmente economiza dinheiro?</p>
               <p className="faq-a">
-                Sim. Quando você enxerga o que tem, compra menos duplicado e usa mais antes de estragar. O desperdício doméstico custa em média R$ 1.000 a R$ 1.400 por ano em cada casa — boa parte é item esquecido até passar do ponto.
+                Sim. Quando você enxerga o que tem, compra menos duplicado e usa mais antes de estragar. As famílias brasileiras desperdiçam, em média, cerca de 129 kg de comida por ano, segundo pesquisa da Embrapa com a FGV.
               </p>
             </li>
           </ul>

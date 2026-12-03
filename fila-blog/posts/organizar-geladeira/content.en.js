@@ -93,7 +93,7 @@ export const faqSchema = {
       name: 'Does an organized fridge actually save money?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes, directly. When you can see what you have, you buy fewer duplicates and use more of it before it spoils. The average American household loses roughly $1,500 a year to wasted food — much of it items forgotten at the back of a shelf until they are unusable.',
+        text: 'Yes, directly. When you can see what you have, you buy fewer duplicates and use more of it before it spoils. An often-cited USDA estimate puts the loss at about $1,500 a year for a family of four.',
       },
     },
   ],
@@ -194,7 +194,7 @@ export default function OrganizeFridgeEn() {
             <p>
               <strong>Organizing a fridge</strong> works when you sort by temperature, not by free space.
               The top shelves and the door are the warmest spots — reserved for condiments, sauces, and short-life leftovers.
-              The bottom shelves are the coldest — reserved for meat, fish, and dairy, which need more cold to hold up.
+              The bottom shelves are the coldest — reserved for meat, fish, and poultry, which need more cold to hold up.
             </p>
           </div>
 
@@ -231,10 +231,10 @@ export default function OrganizeFridgeEn() {
             You have opened the fridge sure there was lettuce in there, dug through three shelves, and given up. Two weeks later you found it — liquefied, at the back of the drawer. That is not bad luck. That is a fridge with no system.
           </p>
           <p>
-            The average American household wastes roughly 325 pounds of food a year, and a large share of total US food waste happens at the household level, not earlier in the supply chain (USDA). The most common cause is not food that spoiled by accident — it is an item bought with no plan, forgotten behind something else on the wrong shelf.
+            The USDA estimates that 30-40% of the US food supply goes to waste, and households are a big part of that. The most common cause is not food that spoiled by accident — it is an item bought with no plan, forgotten behind something else on the wrong shelf.
           </p>
           <p>
-            In dollars, that adds up to around $1,500 a year per household of four, according to USDA figures. That is money already spent on food that never made it to a plate. Sorting by temperature zone fixes a good chunk of it, because the right food in the right spot lasts longer and stays visible.
+            In dollars, an often-cited USDA estimate puts it at about $1,500 a year for a family of four. That is money already spent on food that never made it to a plate. Sorting by temperature zone fixes a good chunk of it, because the right food in the right spot lasts longer and stays visible.
           </p>
 
           {/* BEFORE YOU START */}
@@ -325,7 +325,7 @@ export default function OrganizeFridgeEn() {
           </p>
           <ul className="item-list">
             <li><strong>Overpacking:</strong> cold air needs to circulate. A fridge stuffed to the ceiling ends up with a warm dead zone in the middle, even with the thermostat set correctly.</li>
-            <li><strong>Storing food hot:</strong> a pan straight off the stove heats up everything around it and forces the compressor to work harder. Let food cool to room temperature before putting it away.</li>
+            <li><strong>Storing food hot:</strong> a pan straight off the stove heats up everything around it and forces the compressor to work harder. Let the steam die down and refrigerate it in shallow containers: cooked food should not sit out for more than 2 hours.</li>
             <li><strong>Only keeping the front visible:</strong> if the new item always goes to the front and the old one gets buried behind it, it only resurfaces once it is no longer usable.</li>
             <li><strong>Eggs in the door:</strong> the warmest, least stable spot — despite the tray built into most doors suggesting otherwise.</li>
           </ul>
@@ -375,7 +375,7 @@ export default function OrganizeFridgeEn() {
             <li className="faq-item">
               <p className="faq-q">Does an organized fridge actually save money?</p>
               <p className="faq-a">
-                Yes. When you can see what you have, you buy fewer duplicates and use more before it spoils. The average American household loses roughly $1,500 a year to wasted food — much of it forgotten until it is unusable.
+                Yes. When you can see what you have, you buy fewer duplicates and use more before it spoils. An often-cited USDA estimate puts the loss at about $1,500 a year for a family of four.
               </p>
             </li>
           </ul>

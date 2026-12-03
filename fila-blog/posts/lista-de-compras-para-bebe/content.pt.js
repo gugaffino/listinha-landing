@@ -45,7 +45,7 @@ export const faqSchema = {
       name: 'Quanto custa o enxoval de um bebê recém-nascido?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Varia muito conforme a marca e o que já tem em casa, mas um enxoval básico funcional — berço, carrinho, bebê-conforto, roupas pros primeiros três meses, fraldas e itens de higiene — costuma ficar entre R$ 2.500 e R$ 6.000. Itens usados ou de bazar de bebê cortam esse valor em até 50%, especialmente móveis e roupa.',
+        text: 'Varia muito conforme a marca e o que já tem em casa, mas um enxoval básico funcional — berço, carrinho, bebê-conforto, roupas pros primeiros três meses, fraldas e itens de higiene — costuma ficar entre R$ 2.500 e R$ 6.000. Itens usados ou de bazar de bebê podem cortar bastante esse valor, especialmente móveis e roupa.',
       },
     },
     {
@@ -61,7 +61,7 @@ export const faqSchema = {
       name: 'Preciso comprar tudo novo ou posso usar itens usados?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Berço, carrinho e roupa podem ser usados sem problema, desde que estejam em bom estado e dentro do prazo de validade de segurança do fabricante. Bebê-conforto e cadeirinha de carro são exceção: compre novos, porque o plástico perde resistência com o tempo e você não sabe se a peça usada já sofreu algum impacto.',
+        text: 'Carrinho, roupa e berço podem ser usados, desde que em bom estado, sem peça faltando ou quebrada. No berço, confira se atende às normas atuais de segurança. Bebê-conforto e cadeirinha de carro são exceção: compre novos, porque o plástico perde resistência com o tempo e você não sabe se a peça usada já sofreu algum impacto.',
       },
     },
     {
@@ -256,7 +256,8 @@ export default function ListaDeComprasParaBebePt() {
             <strong>Quarto e mobiliário.</strong> Base pra montar o espaço do bebê, mesmo que seja um canto do quarto dos pais.
           </p>
           <ul className="item-list">
-            <li><strong>Berço</strong> com colchão firme e impermeável</li>
+            <li><strong>Berço</strong> com selo do Inmetro e colchão firme, do tamanho do berço</li>
+              <li><strong>Sono seguro:</strong> bebê dorme de barriga pra cima, sem travesseiro, protetor de berço, cobertor solto ou bicho de pelúcia</li>
             <li><strong>Trocador</strong> ou cômoda com tampo de trocar fralda</li>
             <li><strong>Luminária</strong> de luz baixa pra troca noturna</li>
             <li><strong>Babá eletrônica</strong> com áudio ou vídeo</li>
@@ -272,7 +273,7 @@ export default function ListaDeComprasParaBebePt() {
             <li><strong>Sabonete</strong> e <strong>shampoo</strong> neutros pra recém-nascido</li>
             <li><strong>Pomada</strong> pra assadura</li>
             <li><strong>Banheira</strong> e toalha com capuz</li>
-            <li><strong>Cotonete</strong> de segurança e escova de cabelo macia</li>
+            <li><strong>Escova</strong> de cabelo macia</li>
           </ul>
 
           <p>
@@ -291,8 +292,8 @@ export default function ListaDeComprasParaBebePt() {
             <strong>Alimentação.</strong> Independente da escolha entre amamentação e fórmula, alguns itens entram pra todo mundo.
           </p>
           <ul className="item-list">
-            <li><strong>Mamadeira</strong> (mesmo amamentando, útil pra água ou leite ordenhado)</li>
-            <li><strong>Escova</strong> de limpar mamadeira e bico</li>
+            <li><strong>Copinho ou colher dosadora</strong> pra leite ordenhado (quem amamenta não precisa de mamadeira, e bebê em aleitamento exclusivo não toma água)</li>
+            <li><strong>Escova</strong> de limpeza, se for usar mamadeira</li>
             <li><strong>Babador</strong> e paninho de boca</li>
             <li><strong>Fórmula infantil</strong>, se for o caso — confirma com o pediatra antes de estocar</li>
           </ul>
@@ -324,10 +325,10 @@ export default function ListaDeComprasParaBebePt() {
           <h2 id="quanto-custa">Quanto custa o enxoval</h2>
 
           <p>
-            O valor varia bastante, mas dá pra montar faixas realistas. Um enxoval básico funcional — berço, carrinho, bebê-conforto, roupa pros primeiros três meses, fralda e item de higiene — fica entre R$ 2.500 e R$ 6.000, dependendo de marca e se os móveis grandes são novos ou usados.
+            O valor varia bastante, mas dá pra montar faixas realistas. Um enxoval básico funcional — berço, carrinho, bebê-conforto, roupa pros primeiros três meses, fralda e item de higiene — costuma ficar, numa estimativa aproximada, entre R$ 2.500 e R$ 6.000, dependendo de marca e se os móveis grandes são novos ou usados.
           </p>
           <p>
-            Os três itens de maior prazo (berço, carrinho, bebê-conforto) também são os que mais pesam no orçamento — costumam somar metade do valor total do enxoval. Comprar esses em bazar de bebê ou de segunda mão corta o gasto em até 50%, desde que o item esteja dentro do prazo de validade de segurança informado pelo fabricante.
+            Os três itens de maior prazo (berço, carrinho, bebê-conforto) também são os que mais pesam no orçamento — costumam somar metade do valor total do enxoval. Comprar berço e carrinho em bazar de bebê ou de segunda mão pode cortar bastante o gasto, desde que estejam completos, sem dano e dentro das normas de segurança.
           </p>
           <p>
             Bebê-conforto e cadeirinha de carro são exceção à regra do usado: compra novo. O plástico perde resistência com o tempo e não tem como saber se a peça usada já sofreu algum impacto que comprometeu a estrutura.
@@ -377,7 +378,7 @@ export default function ListaDeComprasParaBebePt() {
             <li className="faq-item">
               <p className="faq-q">Quanto custa o enxoval de um bebê recém-nascido?</p>
               <p className="faq-a">
-                Varia conforme a marca e o que já tem em casa, mas um enxoval básico funcional — berço, carrinho, bebê-conforto, roupa pros primeiros três meses, fralda e item de higiene — costuma ficar entre R$ 2.500 e R$ 6.000. Itens usados cortam esse valor em até 50%, especialmente móveis e roupa.
+                Varia conforme a marca e o que já tem em casa, mas um enxoval básico funcional — berço, carrinho, bebê-conforto, roupa pros primeiros três meses, fralda e item de higiene — costuma ficar entre R$ 2.500 e R$ 6.000. Itens usados podem cortar bastante esse valor, especialmente móveis e roupa.
               </p>
             </li>
             <li className="faq-item">
@@ -389,7 +390,7 @@ export default function ListaDeComprasParaBebePt() {
             <li className="faq-item">
               <p className="faq-q">Preciso comprar tudo novo ou posso usar itens usados?</p>
               <p className="faq-a">
-                Berço, carrinho e roupa podem ser usados, desde que em bom estado e dentro do prazo de validade de segurança do fabricante. Bebê-conforto e cadeirinha de carro são exceção: compre novos, porque o plástico perde resistência com o tempo.
+                Carrinho, roupa e berço podem ser usados, desde que em bom estado, sem peça faltando ou quebrada. No berço, confira se atende às normas atuais de segurança. Bebê-conforto e cadeirinha de carro são exceção: compre novos, porque o plástico perde resistência com o tempo.
               </p>
             </li>
             <li className="faq-item">

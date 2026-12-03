@@ -85,7 +85,7 @@ export const faqSchema = {
       name: '¿La alcachofa engorda?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'No. Una alcachofa mediana cocida tiene unas 47 kcal por cada 100g, es rica en fibra y prácticamente libre de grasa. Lo que engorda es el acompañamiento — mantequilla derretida, mayonesa o salsas pesadas que suelen venir con ella. La alcachofa en sí es una de las verduras más ligeras que existen.',
+        text: 'No. La alcachofa cocida tiene unas 50 kcal por cada 100g, es rica en fibra y prácticamente libre de grasa. Lo que engorda es el acompañamiento — mantequilla derretida, mayonesa o salsas pesadas que suelen venir con ella. La alcachofa en sí es una de las verduras más ligeras que existen.',
       },
     },
     {
@@ -270,13 +270,13 @@ export default function AlcachofraEs() {
           <h2 id="cinarina">Qué es la cinarina</h2>
 
           <p>
-            La cinarina es el principal compuesto bioactivo de la alcachofa, presente sobre todo en las hojas externas y en el tallo. Es un ácido fenólico responsable, en buena parte, del sabor ligeramente amargo característico de la verdura.
+            La cinarina es el principal compuesto bioactivo de la alcachofa, presente sobre todo en las hojas externas y en el tallo. Es un compuesto fenólico que contribuye al sabor ligeramente amargo de la verdura.
           </p>
           <p>
             El efecto más estudiado de la cinarina es sobre la producción de bilis en el hígado. Estimula la secreción biliar, lo que ayuda a digerir la grasa y es la base del uso tradicional de la alcachofa — y de su té — como apoyo digestivo después de comidas pesadas.
           </p>
           <p>
-            Dato curioso: la cinarina también es responsable de un efecto conocido como "agua dulce" — después de comer alcachofa, mucha gente nota un sabor dulzón al beber agua enseguida. El compuesto bloquea temporalmente ciertos receptores de sabor amargo en la lengua, haciendo que el agua parezca más dulce de lo que es. No es imaginación, es química real.
+            Dato curioso: la cinarina también es responsable de un efecto conocido como "agua dulce" — después de comer alcachofa, mucha gente nota un sabor dulzón al beber agua enseguida. La explicación más aceptada es que compuestos de la alcachofa inhiben por un momento los receptores del sabor dulce; cuando el agua los enjuaga, vuelven a responder y el agua sabe dulce. No es imaginación.
           </p>
           <p>
             La concentración de cinarina es mayor en las hojas externas — la parte que la mayoría descarta — que en el corazón, que es lo que más se consume. Eso significa que quien solo come el corazón se pierde buena parte del compuesto activo, aunque gane en practicidad.
@@ -301,7 +301,7 @@ export default function AlcachofraEs() {
             La lista de beneficios que circula por ahí suele exagerar. Aquí quedan los que tienen respaldo en estudios publicados, con la salvedad de que buena parte de la investigación usa extracto concentrado de hoja, no la cantidad que se come en una comida normal.
           </p>
           <p>
-            <strong>Digestión e hígado.</strong> Es el uso más tradicional y el más estudiado. La cinarina estimula la producción de bilis, lo que ayuda a digerir grasa y se asocia con alivio de síntomas de indigestión, como la hinchazón y el malestar después de una comida pesada. El extracto de alcachofa se vende como suplemento hepático en varios países por este mecanismo.
+            <strong>Digestión e hígado.</strong> Es el uso más tradicional y el más estudiado. La cinarina estimula la producción de bilis, lo que ayuda a digerir grasa y se asocia con alivio de síntomas de indigestión, como la hinchazón y el malestar después de una comida pesada. El extracto de alcachofa se vende como suplemento hepático en varios países por este mecanismo. Quien tenga problemas de hígado o vías biliares, cálculos en la vesícula o alergia a plantas de la familia de las margaritas debe consultar al médico antes de usar el té o el extracto.
           </p>
           <p>
             <strong>Colesterol.</strong> Algunos estudios clínicos asocian el extracto de hoja de alcachofa con una reducción modesta del colesterol total y el LDL. El efecto es real, pero pequeño — no reemplaza el tratamiento ni la dieta cuando el colesterol está realmente alto.
@@ -349,7 +349,7 @@ export default function AlcachofraEs() {
           <h2 id="comprar-guardar">Cómo comprar y guardar alcachofa</h2>
 
           <p>
-            La alcachofa fresca suele costar unos dólares la unidad en mercados y supermercados, con el precio bajando durante la temporada alta — normalmente otoño e invierno en el hemisferio sur — cuando además la calidad sube. Fuera de temporada, es más cara y menos común en las góndolas.
+            La alcachofa fresca suele costar unos dólares la unidad en mercados y supermercados, con el precio bajando durante la temporada alta, que cambia según el país, cuando además la calidad sube. Fuera de temporada, es más cara y menos común en las góndolas.
           </p>
           <p>
             Al elegirla, aprieta suavemente las hojas: deben estar bien cerradas y hacer un leve crujido. El peso importa más que el tamaño — prefiere la que se sienta pesada para su volumen, señal de que está bien hidratada por dentro. Hojas abiertas, marchitas o con puntas oscuras indican una alcachofa que ya perdió frescura.
@@ -392,13 +392,13 @@ export default function AlcachofraEs() {
             <li className="faq-item">
               <p className="faq-q">¿Cuál es la diferencia entre la alcachofa y el tupinambo?</p>
               <p className="faq-a">
-                Son plantas distintas que solo comparten parte del nombre popular. El tupinambo es un tubérculo de la familia del girasol, sin flor, hojas ni corazón — sabor entre papa y alcachofa, pero planta y uso completamente diferentes.
+                Son plantas distintas que solo comparten parte del nombre popular. El tupinambo es un tubérculo de la familia del girasol, y lo que se come es el tubérculo, sin botón floral ni corazón — sabor entre papa y alcachofa, pero planta y uso completamente diferentes.
               </p>
             </li>
             <li className="faq-item">
               <p className="faq-q">¿La alcachofa engorda?</p>
               <p className="faq-a">
-                No. Una alcachofa mediana cocida tiene unas 47 kcal por cada 100g, rica en fibra y casi sin grasa. Lo que engorda es el acompañamiento — mantequilla, mayonesa o una salsa pesada que suele venir con ella.
+                No. La alcachofa cocida tiene unas 50 kcal por cada 100g, rica en fibra y casi sin grasa. Lo que engorda es el acompañamiento — mantequilla, mayonesa o una salsa pesada que suele venir con ella.
               </p>
             </li>
             <li className="faq-item">

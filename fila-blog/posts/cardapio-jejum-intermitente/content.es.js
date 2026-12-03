@@ -61,7 +61,7 @@ export const faqSchema = {
       name: '¿El ayuno intermitente es seguro para todo el mundo?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'No. Las personas embarazadas, quienes tienen antecedentes de trastornos alimentarios y quienes usan insulina u otros medicamentos que dependen del horario de las comidas no deberían empezar sin supervisión médica o nutricional. Fuera de esos casos, igual vale la pena consultar a un profesional antes de cambiar la rutina de alimentación.',
+        text: 'No. Las personas embarazadas o en lactancia, los menores de 18 años, quienes tienen diabetes o antecedentes de trastornos alimentarios y quienes usan insulina u otros medicamentos que dependen del horario de las comidas no deberían empezar sin supervisión médica o nutricional. Fuera de esos casos, igual vale la pena consultar a un profesional antes de cambiar la rutina de alimentación.',
       },
     },
     {
@@ -385,7 +385,7 @@ export default function MenuAyunoIntermitenteEs() {
           <ul className="item-list">
             <li>Café con leche, crema o azúcar</li>
             <li>Jugo de fruta, incluso sin azúcar añadida</li>
-            <li>Refresco — el &quot;zero&quot; también cuenta</li>
+            <li>Refresco común (el &quot;zero&quot; casi no tiene calorías, pero muchos protocolos también lo cortan)</li>
             <li>Chicle con azúcar</li>
             <li>Cualquier cosa que comiste pensando &quot;es solo un bocado&quot;</li>
           </ul>
@@ -570,8 +570,7 @@ export default function MenuAyunoIntermitenteEs() {
               <div className="tip-body">
                 <strong>Confundir sed con hambre</strong>
                 <span>
-                  Buena parte del hambre en las primeras horas de ayuno es deshidratación
-                  disfrazada. Un vaso de agua resuelve más de lo que parece.
+                  Parte del hambre en las primeras horas de ayuno puede ser sed. Un vaso de agua resuelve más de lo que parece.
                 </span>
               </div>
             </li>
@@ -660,8 +659,7 @@ export default function MenuAyunoIntermitenteEs() {
             <li className="faq-item">
               <p className="faq-q">¿El ayuno intermitente es seguro para todo el mundo?</p>
               <p className="faq-a">
-                No. <strong>Las personas embarazadas, quienes tienen antecedentes de trastornos
-                alimentarios</strong> y quienes usan insulina u otros medicamentos que dependen
+                No. <strong>Las personas embarazadas o en lactancia, los menores de 18 años, quienes tienen diabetes o antecedentes de trastornos alimentarios</strong> y quienes usan insulina u otros medicamentos que dependen
                 del horario de las comidas no deberían empezar sin supervisión médica o nutricional.
               </p>
             </li>

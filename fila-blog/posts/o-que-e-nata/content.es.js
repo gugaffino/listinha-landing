@@ -69,7 +69,7 @@ export const faqSchema = {
       name: '¿Cómo hacer crema de leche en casa?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Necesitas leche no homogeneizada, cruda o comprada directo a un productor pequeño. Déjala en el refrigerador, sin moverla, entre 24 y 48 horas en un recipiente ancho. La grasa sube y forma una capa espesa en la superficie, que retiras con una cuchara. La leche de cartón de larga vida no funciona: ya está homogeneizada y no se separa.',
+        text: 'Necesitas leche pasteurizada y no homogeneizada (revisa la etiqueta). No uses leche cruda: puede tener bacterias peligrosas. Déjala en el refrigerador, sin moverla, entre 24 y 48 horas en un recipiente ancho. La grasa sube y forma una capa espesa en la superficie, que retiras con una cuchara. La leche de cartón de larga vida no funciona: ya está homogeneizada y no se separa.',
       },
     },
     {
@@ -219,7 +219,7 @@ export default function CremaDeLecheEs() {
           <h2 id="que-es">Qué es la crema de leche</h2>
 
           <p>
-            La crema de leche es la capa de grasa que se separa de la leche no homogeneizada cuando se deja reposar sin moverla. En leche cruda o de productor pequeño, los glóbulos de grasa son más ligeros que el resto del líquido y suben solos a la superficie. En la industria, el proceso se acelera con centrifugación, pero el principio físico es el mismo.
+            La crema de leche es la capa de grasa que se separa de la leche no homogeneizada cuando se deja reposar sin moverla. En la leche no homogeneizada, los glóbulos de grasa son más ligeros que el resto del líquido y suben solos a la superficie. En la industria, el proceso se acelera con centrifugación, pero el principio físico es el mismo.
           </p>
           <p>
             En la práctica, eso da una crema espesa, de color blanco a amarillo pálido, con un contenido de grasa que para la versión de batir suele estar entre 30% y 40%. Una vez separada, se pasteuriza para que dure más en el refrigerador.
@@ -250,13 +250,13 @@ export default function CremaDeLecheEs() {
           <h2 id="en-casa">Cómo hacer crema de leche en casa</h2>
 
           <p>
-            Hacer crema de leche en casa necesita un ingrediente específico: leche no homogeneizada, cruda o comprada directo a un productor pequeño o mercado local. La leche de cartón de larga vida no sirve —ya pasó por un proceso industrial de homogeneización que rompe los glóbulos de grasa y evita la separación.
+            Hacer crema de leche en casa necesita un ingrediente específico: leche pasteurizada y no homogeneizada (revisa la etiqueta). No uses leche cruda, que puede tener bacterias peligrosas. La leche de cartón de larga vida no sirve —ya pasó por un proceso industrial de homogeneización que rompe los glóbulos de grasa y evita la separación.
           </p>
           <p>
             Con la leche correcta, el proceso es simple: ponla en un recipiente de boca ancha y déjala en el refrigerador, sin moverla, entre 24 y 48 horas. La grasa sube y forma una capa espesa en la superficie, que retiras con una cuchara y guardas en un envase cerrado. Parece un truco de magia la primera vez, pero es solo física —la grasa es más ligera que el líquido de abajo.
           </p>
           <p>
-            El rendimiento es bajo: un litro de leche de productor suele dar apenas unas cucharadas de crema, no un envase lleno. Por eso quien lo hace con regularidad suele comprar leche directo del campo en mayor cantidad, solo para este fin.
+            El rendimiento es bajo: un litro de esa leche suele dar apenas unas cucharadas de crema, no un envase lleno. Por eso quien lo hace con regularidad suele comprar esa leche en mayor cantidad, solo para este fin.
           </p>
 
           {/* CÓMO USAR */}
@@ -348,7 +348,7 @@ export default function CremaDeLecheEs() {
             <li className="faq-item">
               <p className="faq-q">¿Cómo hacer crema de leche en casa?</p>
               <p className="faq-a">
-                Necesitas leche no homogeneizada, cruda o de productor pequeño. Déjala en el refrigerador, sin moverla, entre 24 y 48 horas en un recipiente ancho, y retira con una cuchara la capa espesa que sube. La leche de cartón de larga vida no funciona.
+                Necesitas leche pasteurizada y no homogeneizada, no leche cruda. Déjala en el refrigerador, sin moverla, entre 24 y 48 horas en un recipiente ancho, y retira con una cuchara la capa espesa que sube. La leche de cartón de larga vida no funciona.
               </p>
             </li>
             <li className="faq-item">

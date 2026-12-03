@@ -294,10 +294,10 @@ export default function ListaCasalEn() {
             A two-person household's monthly grocery bill runs roughly <strong>$800 to $1,000</strong>, based on USDA's moderate-cost food plan for two adults. Where you land in that range depends on how often you cook at home versus order delivery, and whether premium cuts or everyday ones fill the cart.
           </p>
           <p>
-            One number worth keeping in mind: shopping without a list tends to push per-trip spending up meaningfully — behavioral research puts the bump anywhere from 15% to 25% higher, largely from unplanned add-ons picked up in the aisle. Over a year, that difference adds up to hundreds of dollars for a two-person household. Sorting the <a href="/en/blog/lista-de-compras-mercado">list by store category</a> before you leave the house already cuts a good chunk of that.
+            One number worth keeping in mind: shopping without a list tends to push per-trip spending up, largely from unplanned add-ons picked up in the aisle. Over a year, those add up. Sorting the <a href="/en/blog/lista-de-compras-mercado">list by store category</a> before you leave the house already cuts a good chunk of that.
           </p>
           <p>
-            Comparing that to delivery helps put it in perspective: a typical delivery order runs $30-$45 once fees and tip are added, for one meal. Cooking at home costs a fraction of that per serving — the monthly gap between a couple that cooks and a couple that orders in regularly often outpaces the entire grocery budget for the month.
+            Comparing that to delivery helps put it in perspective: a single delivery meal, with fees and tip, usually costs far more than the same dish cooked at home. Cooking at home costs a fraction of that per serving — the monthly gap between a couple that cooks and a couple that orders in regularly often outpaces the entire grocery budget for the month.
           </p>
 
           {/* SPLITTING */}

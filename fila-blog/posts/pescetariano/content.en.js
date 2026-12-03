@@ -362,7 +362,7 @@ export default function PescatarianEn() {
 
           <h3>Mercury in larger fish</h3>
           <p>
-            Bigger fish higher up the food chain — tuna, swordfish, shark — accumulate more mercury. Eating a variety, mixing in smaller fish like sardines and tilapia, solves the problem. Relying only on canned tuna every single day is the scenario that raises real concern.
+            Bigger fish higher up the food chain — tuna, swordfish, shark — accumulate more mercury. Eating a variety, mixing in smaller fish like sardines and tilapia, lowers the risk a lot. Pregnant or breastfeeding people and young children should avoid the large high-mercury fish and follow medical advice. Relying only on canned tuna every single day is the scenario that raises real concern.
           </p>
 
           <h3>The cost of good fish</h3>

@@ -228,7 +228,7 @@ export default function AlkalineFoodsEn() {
           <h2 id="what-are-they">What alkaline foods are</h2>
 
           <p>
-            The classification comes from an idea called the potential renal acid load, or PRAL. Once a food is digested and metabolized, it leaves behind a mineral residue. If that residue is rich in potassium, magnesium, and calcium, the food gets filed as alkaline. If it is rich in phosphorus and sulfur, it gets filed as acidic.
+            The classification comes from the acid-ash hypothesis, usually estimated with the potential renal acid load, or PRAL. Once a food is digested and metabolized, it leaves behind a mineral residue. If that residue is rich in potassium, magnesium, and calcium, the food gets filed as alkaline. If it is rich in phosphorus and sulfur, it gets filed as acidic.
           </p>
           <p>
             Vegetables, fruit, and most produce fall into the first group. Meat, eggs, dairy, refined grains, and sugar fall into the second. That is why lemon — undeniably acidic in the glass — ends up on the alkaline side: what matters is not the pH of the raw food, it is the residue left behind afterward.
@@ -253,7 +253,7 @@ export default function AlkalineFoodsEn() {
           <h2 id="science" className="img-above">What the science actually says</h2>
 
           <p>
-            Human blood pH sits between 7.35 and 7.45. Straying far outside that range, in either direction, is a medical emergency, not a consequence of last night&apos;s dinner. Lungs and kidneys adjust that balance within minutes, constantly, regardless of what is on the plate. No food, however alkaline on paper, moves that number.
+            Human blood pH sits between 7.35 and 7.45. Straying far outside that range, in either direction, is a medical emergency, not a consequence of last night&apos;s dinner. Blood buffers, lungs, and kidneys regulate that balance constantly, regardless of what is on the plate. No food, however alkaline on paper, moves that number.
           </p>
           <p>
             What diet can shift is urine pH, and only temporarily. That measures what the kidneys are excreting at that moment, not the overall state of the body. An alkaline reading on a urine test strip does not mean anything got "detoxed" — it means you had vegetables at lunch.
@@ -310,9 +310,9 @@ export default function AlkalineFoodsEn() {
             Outside the produce aisle, the list gets a lot shorter. Most grains and proteins are classed as neutral or acidic, but a few specific items land on the alkaline side:
           </p>
           <ul className="item-list">
-            <li><strong>Almonds</strong>, the most commonly cited alkaline nut</li>
+            <li><strong>Almonds</strong>, often cited as alkaline, although some tables place them on the acidic side</li>
             <li><strong>Quinoa</strong>, one of the few grains rated neutral to alkaline</li>
-            <li><strong>Lentils</strong>, with caveats — sources disagree here</li>
+            <li><strong>Lentils</strong> show up on some lists, but PRAL calculations lean acidic</li>
             <li><strong>Olive oil</strong>, used as the default fat across most versions of the diet</li>
           </ul>
           <p>
@@ -331,7 +331,7 @@ export default function AlkalineFoodsEn() {
             <li><strong>Dairy</strong>, like milk and cheese</li>
             <li><strong>Refined grains</strong>, like white rice and white flour</li>
             <li><strong>Refined sugar</strong> and sweets</li>
-            <li><strong>Coffee</strong> and alcohol</li>
+            <li><strong>Coffee</strong> and alcohol, on popular diet lists (tables disagree)</li>
           </ul>
           <p>
             A diet that eliminates this entire group without a replacement plan runs a real risk of falling short on protein, iron, calcium, and B12. The point is not to ban these foods — it is to balance the plate with more vegetables and fruit around them.

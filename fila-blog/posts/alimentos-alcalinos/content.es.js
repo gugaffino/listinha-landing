@@ -228,7 +228,7 @@ export default function AlimentosAlcalinosEs() {
           <h2 id="que-son">Qué son los alimentos alcalinos</h2>
 
           <p>
-            La clasificación viene de una idea llamada carga ácida renal potencial (PRAL, por sus siglas en inglés). Después de que un alimento se digiere y se metaboliza, deja atrás un residuo mineral. Si ese residuo es rico en potasio, magnesio y calcio, el alimento entra en la lista de los alcalinos. Si es rico en fósforo y azufre, entra en la lista de los ácidos.
+            La clasificación viene de la hipótesis del residuo ácido-alcalino, que suele estimarse con la carga ácida renal potencial (PRAL, por sus siglas en inglés). Después de que un alimento se digiere y se metaboliza, deja atrás un residuo mineral. Si ese residuo es rico en potasio, magnesio y calcio, el alimento entra en la lista de los alcalinos. Si es rico en fósforo y azufre, entra en la lista de los ácidos.
           </p>
           <p>
             Las verduras, las frutas y la mayoría de las hortalizas caen en el primer grupo. La carne, el huevo, los lácteos, los granos refinados y el azúcar caen en el segundo. Por eso el limón, ácido en el vaso sin ninguna duda, aparece del lado alcalino de la lista: lo que importa no es el pH del alimento crudo, es el residuo que deja después.
@@ -253,7 +253,7 @@ export default function AlimentosAlcalinosEs() {
           <h2 id="ciencia" className="img-above">Qué dice realmente la ciencia</h2>
 
           <p>
-            El pH de la sangre humana se mantiene entre 7,35 y 7,45. Salir mucho de ese rango, hacia cualquier lado, es una emergencia médica, no una consecuencia de la última comida. Los pulmones y los riñones ajustan ese equilibrio en minutos, todo el tiempo, sin importar qué haya en el plato. Ningún alimento, por más alcalino que sea en el papel, cambia ese número.
+            El pH de la sangre humana se mantiene entre 7,35 y 7,45. Salir mucho de ese rango, hacia cualquier lado, es una emergencia médica, no una consecuencia de la última comida. La sangre tiene sistemas amortiguadores, y los pulmones y los riñones regulan ese equilibrio todo el tiempo, sin importar qué haya en el plato. Ningún alimento, por más alcalino que sea en el papel, cambia ese número.
           </p>
           <p>
             Lo que la dieta sí puede alterar es el pH de la orina, y solo de forma temporal. Eso mide lo que el riñón está eliminando en ese momento, no el estado general del cuerpo. Una tira de prueba con resultado alcalino no significa que hayas "desintoxicado" nada, significa que comiste verdura en el almuerzo.
@@ -310,9 +310,9 @@ export default function AlimentosAlcalinosEs() {
             Fuera de la sección de frutas y verduras, la lista se vuelve mucho más corta. La mayoría de los granos y proteínas se clasifican como neutros o ácidos, pero algunos nombres específicos quedan del lado alcalino:
           </p>
           <ul className="item-list">
-            <li><strong>Almendras</strong>, el fruto seco más citado como alcalino</li>
+            <li><strong>Almendras</strong>, muy citadas como alcalinas, aunque algunas tablas las ponen del lado ácido</li>
             <li><strong>Quinoa</strong>, uno de los pocos granos considerados neutros a alcalinos</li>
-            <li><strong>Lentejas</strong>, con matices: las fuentes no coinciden del todo aquí</li>
+            <li><strong>Lentejas</strong> aparecen en algunas listas, pero según el cálculo PRAL tienden al lado ácido</li>
             <li><strong>Aceite de oliva</strong>, usado como grasa base en la mayoría de las versiones de la dieta</li>
           </ul>
           <p>
@@ -331,7 +331,7 @@ export default function AlimentosAlcalinosEs() {
             <li><strong>Lácteos</strong>, como la leche y el queso</li>
             <li><strong>Granos refinados</strong>, como el arroz blanco y la harina blanca</li>
             <li><strong>Azúcar refinada</strong> y dulces</li>
-            <li><strong>Café</strong> y alcohol</li>
+            <li><strong>Café</strong> y alcohol, en las listas populares de la dieta (las tablas no coinciden)</li>
           </ul>
           <p>
             Una dieta que elimina todo este grupo sin un plan de reemplazo corre el riesgo real de que falte proteína, hierro, calcio y vitamina B12. El punto no es prohibir estos alimentos, es equilibrar el plato con más verdura y fruta alrededor de ellos.

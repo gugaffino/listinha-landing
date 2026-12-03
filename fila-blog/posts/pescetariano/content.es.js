@@ -362,7 +362,7 @@ export default function PescetarianoEs() {
 
           <h3>Mercurio en pescados grandes</h3>
           <p>
-            Los pescados más grandes y más arriba en la cadena alimentaria —atún, tiburón, pez espada— acumulan más mercurio. Comer variado, alternando con pescados más pequeños como la sardina y la tilapia, resuelve el problema. Depender solo del atún en lata todos los días es el escenario que sí genera preocupación real.
+            Los pescados más grandes y más arriba en la cadena alimentaria —atún, tiburón, pez espada— acumulan más mercurio. Comer variado, alternando con pescados más pequeños como la sardina y la tilapia, reduce bastante el riesgo. Las embarazadas, quienes amamantan y los niños deben evitar los pescados grandes y seguir la orientación médica. Depender solo del atún en lata todos los días es el escenario que sí genera preocupación real.
           </p>
 
           <h3>El precio del buen pescado</h3>

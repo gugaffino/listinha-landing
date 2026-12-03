@@ -77,7 +77,7 @@ export const faqSchema = {
       name: 'What is the difference between an artichoke and a Jerusalem artichoke?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'They are completely different plants that only share a name. A Jerusalem artichoke, also called a sunchoke, is a knobby tuber in the sunflower family — no flower bud, no leaves, no heart involved. The flavor sits somewhere between potato and artichoke, but the plant and how you cook it are entirely different.',
+        text: 'They are completely different plants that only share a name. A Jerusalem artichoke, also called a sunchoke, is a knobby tuber in the sunflower family — and what you eat is the tuber, with no flower bud or heart involved. The flavor sits somewhere between potato and artichoke, but the plant and how you cook it are entirely different.',
       },
     },
     {
@@ -85,7 +85,7 @@ export const faqSchema = {
       name: 'Is artichoke fattening?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'No. A medium cooked artichoke has around 47 calories per 100g, is high in fiber, and is nearly fat-free. What adds calories is the dip — melted butter, mayonnaise, or a heavy sauce that usually comes with it. The artichoke itself is one of the lighter vegetables out there.',
+        text: 'No. Cooked artichoke has around 53 calories per 100g, is high in fiber, and is nearly fat-free. What adds calories is the dip — melted butter, mayonnaise, or a heavy sauce that usually comes with it. The artichoke itself is one of the lighter vegetables out there.',
       },
     },
     {
@@ -270,13 +270,13 @@ export default function ArtichokeEn() {
           <h2 id="cynarin">What cynarin is</h2>
 
           <p>
-            Cynarin is the main bioactive compound in artichoke, concentrated mostly in the outer leaves and stem. It is a phenolic acid, and it is largely responsible for the vegetable&apos;s characteristic mild bitterness.
+            Cynarin is the main bioactive compound in artichoke, concentrated mostly in the outer leaves and stem. It is a phenolic compound that contributes to the vegetable&apos;s mild bitterness.
           </p>
           <p>
             Cynarin&apos;s best-studied effect is on bile production in the liver. It stimulates bile secretion, which helps digest fat — the basis for the traditional use of artichoke, and artichoke tea, as digestive support after a heavy meal.
           </p>
           <p>
-            A fun side effect: cynarin is also behind something called the "miracle fruit" water effect — after eating artichoke, plenty of people notice water tastes slightly sweet right afterward. The compound temporarily blocks certain bitter-taste receptors on the tongue, making water taste sweeter than it is. That is real chemistry, not a placebo.
+            A fun side effect: cynarin is also behind something called the "miracle fruit" water effect — after eating artichoke, plenty of people notice water tastes slightly sweet right afterward. The leading explanation is that artichoke compounds briefly inhibit sweet-taste receptors; when water rinses them off, the receptors respond again and the water tastes sweet. It is not your imagination.
           </p>
           <p>
             Cynarin concentration is highest in the outer leaves — the part most people throw away — not in the heart, which is what gets eaten most. That means anyone who only eats the heart is missing out on most of the active compound, even while gaining convenience.
@@ -301,7 +301,7 @@ export default function ArtichokeEn() {
             The list of benefits attributed to artichoke online tends to run generous. Here is what actually holds up in published research, with the caveat that most of it uses concentrated leaf extract, not the amount you get from eating one at dinner.
           </p>
           <p>
-            <strong>Digestion and liver support.</strong> This is the most traditional and best-studied use. Cynarin stimulates bile production, which helps digest fat and is linked to relief from indigestion symptoms like bloating and discomfort after a heavy meal. Artichoke leaf extract is sold as a liver-support supplement in several countries based on this mechanism.
+            <strong>Digestion and liver support.</strong> This is the most traditional and best-studied use. Cynarin stimulates bile production, which helps digest fat and is linked to relief from indigestion symptoms like bloating and discomfort after a heavy meal. Artichoke leaf extract is sold as a liver-support supplement in several countries based on this mechanism. Anyone with liver or bile duct problems, gallstones, or an allergy to plants in the daisy family should talk to a doctor before using the tea or extract.
           </p>
           <p>
             <strong>Cholesterol.</strong> Some clinical studies link artichoke leaf extract to a modest drop in total and LDL cholesterol. The effect is real but small — it does not replace treatment or diet changes when cholesterol is genuinely high.
@@ -392,13 +392,13 @@ export default function ArtichokeEn() {
             <li className="faq-item">
               <p className="faq-q">What is the difference between an artichoke and a Jerusalem artichoke?</p>
               <p className="faq-a">
-                Completely different plants that only share a name. A Jerusalem artichoke, or sunchoke, is a tuber in the sunflower family, with no flower bud, leaves, or heart. Flavor sits between potato and artichoke, but the plant and how you cook it are entirely different.
+                Completely different plants that only share a name. A Jerusalem artichoke, or sunchoke, is a tuber in the sunflower family, and what you eat is the tuber, with no flower bud or heart. Flavor sits between potato and artichoke, but the plant and how you cook it are entirely different.
               </p>
             </li>
             <li className="faq-item">
               <p className="faq-q">Is artichoke fattening?</p>
               <p className="faq-a">
-                No. A medium cooked artichoke has around 47 calories per 100g, high in fiber and nearly fat-free. What adds calories is the dip — butter, mayonnaise, or a heavy sauce that usually comes with it.
+                No. Cooked artichoke has around 53 calories per 100g, high in fiber and nearly fat-free. What adds calories is the dip — butter, mayonnaise, or a heavy sauce that usually comes with it.
               </p>
             </li>
             <li className="faq-item">

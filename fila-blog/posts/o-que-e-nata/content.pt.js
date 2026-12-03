@@ -45,7 +45,7 @@ export const faqSchema = {
       name: 'Nata é a mesma coisa que creme de leite fresco?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Quase, mas não exatamente. Os dois são pasteurizados e não levam amido, mas a nata tem mais gordura — geralmente acima de 45%, contra cerca de 35% do creme de leite fresco. Na prática, os dois batem chantilly e vão bem em molhos. A nata rende um chantilly mais firme por ter mais gordura.',
+        text: 'Quase, mas não exatamente. Os dois são pasteurizados e não levam amido, mas a nata tem mais gordura — pelo menos 45%, contra cerca de 35% do creme de leite fresco. Na prática, os dois batem chantilly e vão bem em molhos. A nata rende um chantilly mais firme por ter mais gordura.',
       },
     },
     {
@@ -53,7 +53,7 @@ export const faqSchema = {
       name: 'Posso substituir nata por creme de leite de caixinha numa receita?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Depende da receita. Para chantilly e manteiga, não — o creme de leite de caixinha tem pouca gordura (17-25%) e leva amido, então não bate em picos firmes. Para molhos cremosos e sopas que não exigem bater, funciona como substituto mais barato, mas talha com mais facilidade perto de ácido ou fervura forte.',
+        text: 'Depende da receita. Para chantilly e manteiga, não — o creme de leite de caixinha tem pouca gordura (17-25%) e costuma levar espessantes, então não bate em picos firmes. Para molhos cremosos e sopas que não exigem bater, funciona como substituto mais barato, mas talha com mais facilidade perto de ácido ou fervura forte.',
       },
     },
     {
@@ -61,7 +61,7 @@ export const faqSchema = {
       name: 'Nata e natas são a mesma coisa?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Sim, é o mesmo produto. "Nata" é o termo usado no Brasil, no singular. Em Portugal, o mesmo laticínio é chamado de "natas", no plural, e aparece com esse nome em receitas e embalagens portuguesas. Se uma receita lusitana pedir "natas para culinária", é a nata que se encontra na seção de laticínios do mercado brasileiro.',
+        text: 'Nem sempre. Em Portugal, "natas" é o nome do creme de leite em geral. Natas para bater (cerca de 35% de gordura) equivalem ao creme de leite fresco; natas culinárias costumam ser mais leves, próximas do creme de leite de caixinha. Confira o teor de gordura no rótulo.',
       },
     },
     {
@@ -69,7 +69,7 @@ export const faqSchema = {
       name: 'Como fazer nata em casa?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Precisa de leite não homogeneizado — tipo A, cru coado ou direto de produtor. Deixe descansar na geladeira, sem agitar, por 24-48 horas em um pote de boca larga. A gordura sobe e forma uma camada espessa na superfície, que você recolhe com uma colher. Leite de caixinha longa vida não funciona: ele já é homogeneizado e não separa.',
+        text: 'Precisa de leite pasteurizado e não homogeneizado (confira o rótulo). Não use leite cru: há risco de contaminação, e a venda pra consumo direto é proibida no Brasil. Deixe descansar na geladeira, sem agitar, por 24-48 horas em um pote de boca larga. A gordura sobe e forma uma camada espessa na superfície, que você recolhe com uma colher. Leite de caixinha longa vida não funciona: ele já é homogeneizado e não separa.',
       },
     },
     {
@@ -184,8 +184,8 @@ export default function NataPt() {
 
           <div className="answer-box">
             <p>
-              <strong>Nata</strong> é um laticínio rico em gordura — geralmente acima de 45% — retirado da camada que sobe à superfície do leite não homogeneizado, hoje obtida por centrifugação industrial.
-              É mais gorda que o <strong>creme de leite fresco</strong> (por volta de 35%) e muito mais que o <strong>creme de leite de caixinha</strong> (17-25%, engrossado com amido).
+              <strong>Nata</strong> é um laticínio rico em gordura — no mínimo 45% — retirado da camada que sobe à superfície do leite não homogeneizado, hoje obtida por centrifugação industrial.
+              É mais gorda que o <strong>creme de leite fresco</strong> (por volta de 35%) e muito mais que o <strong>creme de leite de caixinha</strong> (17-25%, geralmente com espessantes).
               Por isso bate chantilly firme sem gelatina, mas não pode fervilhar sem cuidado.
             </p>
           </div>
@@ -219,13 +219,13 @@ export default function NataPt() {
           <h2 id="o-que-e">O que é nata</h2>
 
           <p>
-            Nata é a camada de gordura que se separa do leite não homogeneizado quando ele descansa sem ser agitado. Em leite cru ou tipo A, os glóbulos de gordura são mais leves que o restante do líquido e sobem naturalmente para a superfície. Na indústria, o processo é acelerado por centrifugação — mas o princípio físico é o mesmo.
+            Nata é a camada de gordura que se separa do leite não homogeneizado quando ele descansa sem ser agitado. No leite não homogeneizado, os glóbulos de gordura são mais leves que o restante do líquido e sobem naturalmente para a superfície. Na indústria, o processo é acelerado por centrifugação — mas o princípio físico é o mesmo.
           </p>
           <p>
-            A norma brasileira (Instrução Normativa 23/2012 do Ministério da Agricultura) descreve a nata como produto lácteo relativamente rico em gordura, em forma de emulsão de gordura em água. Na prática, isso significa um creme espesso, de cor branca a amarelo-clara, com teor de gordura que costuma passar de 45%. Depois de separada, ela é pasteurizada para durar mais na geladeira.
+            A norma brasileira (Instrução Normativa 23/2012 do Ministério da Agricultura) descreve a nata como produto lácteo relativamente rico em gordura, em forma de emulsão de gordura em água. Na prática, isso significa um creme espesso, de cor branca a amarelo-clara, com pelo menos 45% de gordura. Depois de separada, ela é pasteurizada para durar mais na geladeira.
           </p>
           <p>
-            Quem já tomou leite tipo A direto da fazenda conhece a cena: a camada grossa que fica em cima do pote na geladeira é justamente a nata, e colher ela antes de agitar o resto já é ritual de família em muita casa.
+            Quem já guardou leite não homogeneizado conhece a cena: a camada grossa que fica em cima do pote na geladeira é justamente a nata, e colher ela antes de agitar o resto já é ritual de família em muita casa.
           </p>
           <p>
             No mercado brasileiro, aparece sob rótulos como "nata fresca" ou "nata para bater", vendida em potes pequenos na seção refrigerada de laticínios — perto do creme de leite fresco e dos iogurtes, nunca na prateleira de produtos longa vida.
@@ -238,7 +238,7 @@ export default function NataPt() {
             Os três aparecem embaralhados em receita de internet, e a confusão custa prato talhado. A diferença real está no teor de gordura e na forma de conservação — não é só nome.
           </p>
           <ul className="item-list">
-            <li><strong>Creme de leite de caixinha</strong> — longa vida (UHT), 17-25% de gordura, engrossado com amido. Não aguenta fervura forte e talha fácil perto de ingrediente ácido, como tomate.</li>
+            <li><strong>Creme de leite de caixinha</strong> — longa vida (UHT), 17-25% de gordura, geralmente com espessantes. Não aguenta fervura forte e talha fácil perto de ingrediente ácido, como tomate.</li>
             <li><strong>Creme de leite fresco</strong> — pasteurizado, por volta de 35% de gordura, sem amido. Mais nobre, usado em molhos finos e sobremesas que pedem textura lisa.</li>
             <li><strong>Nata</strong> — pasteurizada, acima de 45% de gordura, a mais encorpada dos três. Ideal para chantilly e manteiga caseira, porque a gordura alta sustenta a estrutura sozinha.</li>
           </ul>
@@ -250,13 +250,13 @@ export default function NataPt() {
           <h2 id="fazer-em-casa">Como fazer nata em casa</h2>
 
           <p>
-            Fazer nata em casa pede um ingrediente específico: leite não homogeneizado, geralmente tipo A, cru coado ou comprado direto de pequeno produtor. Leite de caixinha longa vida não serve — ele já passou por homogeneização industrial, que quebra os glóbulos de gordura e impede a separação.
+            Fazer nata em casa pede um ingrediente específico: leite pasteurizado e não homogeneizado (confira o rótulo). Não use leite cru, que pode carregar bactérias e não pode ser vendido pra consumo direto no Brasil. Leite de caixinha longa vida não serve — ele já passou por homogeneização industrial, que quebra os glóbulos de gordura e impede a separação.
           </p>
           <p>
             Com o leite certo, o processo é simples: coloque num pote de boca larga e deixe na geladeira, sem agitar, por 24 a 48 horas. A gordura sobe e forma uma camada espessa na superfície, que você recolhe com uma colher e guarda em pote fechado. Parece feitiçaria na primeira vez, mas é só física — gordura é mais leve que o líquido por baixo.
           </p>
           <p>
-            O rendimento é baixo: um litro de leite tipo A costuma dar algumas colheres de nata, não um pote cheio. Por isso, quem faz regularmente costuma comprar leite direto de produtor em quantidade maior, só para esse fim.
+            O rendimento é baixo: um litro desse leite costuma dar algumas colheres de nata, não um pote cheio. Por isso, quem faz regularmente costuma comprar esse leite em quantidade maior, só para esse fim.
           </p>
 
           {/* COMO USAR */}
@@ -281,7 +281,7 @@ export default function NataPt() {
             <strong>Chantilly.</strong> Bata nata bem gelada — ela, a tigela e os batedores — até formar picos firmes. O teor alto de gordura sustenta a estrutura sozinho, sem gelatina incolor nem estabilizante. Pare no ponto certo: bater demais vira manteiga.
           </p>
           <p>
-            <strong>Molhos cremosos.</strong> Massas, risotos e carnes ao molho branco ganham corpo com nata finalizada fora do fogo, em fogo baixo, para não talhar. Funciona melhor adicionada no final, não fervida junto com o resto.
+            <strong>Molhos cremosos.</strong> Massas, risotos e carnes ao molho branco ganham corpo com nata adicionada no final, em fogo baixo, para não talhar. Funciona melhor adicionada no final, não fervida junto com o resto.
           </p>
           <p>
             <strong>Sopas.</strong> Um fio de nata na hora de servir deixa a sopa mais aveludada sem precisar de farinha para engrossar.
@@ -330,25 +330,25 @@ export default function NataPt() {
             <li className="faq-item">
               <p className="faq-q">Nata é a mesma coisa que creme de leite fresco?</p>
               <p className="faq-a">
-                Quase. Os dois são pasteurizados e sem amido, mas a nata tem mais gordura — acima de 45%, contra cerca de 35% do creme de leite fresco. Os dois batem chantilly e vão bem em molhos; a nata rende um chantilly mais firme por ter mais gordura.
+                Quase. Os dois são pasteurizados e sem amido, mas a nata tem mais gordura — pelo menos 45%, contra cerca de 35% do creme de leite fresco. Os dois batem chantilly e vão bem em molhos; a nata rende um chantilly mais firme por ter mais gordura.
               </p>
             </li>
             <li className="faq-item">
               <p className="faq-q">Posso substituir nata por creme de leite de caixinha numa receita?</p>
               <p className="faq-a">
-                Depende da receita. Para chantilly e manteiga, não — o de caixinha tem pouca gordura e leva amido, não bate em picos firmes. Para molho e sopa que não exigem bater, funciona como substituto mais barato, mas talha com mais facilidade perto de ácido ou fervura forte.
+                Depende da receita. Para chantilly e manteiga, não — o de caixinha tem pouca gordura e costuma levar espessantes, não bate em picos firmes. Para molho e sopa que não exigem bater, funciona como substituto mais barato, mas talha com mais facilidade perto de ácido ou fervura forte.
               </p>
             </li>
             <li className="faq-item">
               <p className="faq-q">Nata e natas são a mesma coisa?</p>
               <p className="faq-a">
-                Sim. "Nata" é o termo brasileiro, no singular. Em Portugal, o mesmo laticínio se chama "natas", no plural, e aparece assim em receitas portuguesas. Se uma receita lusitana pedir "natas para culinária", é a nata vendida na seção de laticínios do mercado brasileiro.
+                Nem sempre. Em Portugal, "natas" é o nome do creme de leite em geral. Natas para bater (cerca de 35% de gordura) equivalem ao creme de leite fresco; natas culinárias costumam ser mais leves, próximas do creme de leite de caixinha. Confira o teor de gordura no rótulo.
               </p>
             </li>
             <li className="faq-item">
               <p className="faq-q">Como fazer nata em casa?</p>
               <p className="faq-a">
-                Precisa de leite não homogeneizado — tipo A ou direto de produtor. Deixe na geladeira, sem agitar, por 24-48 horas num pote de boca larga. A gordura sobe e forma uma camada espessa, que você recolhe com colher. Leite de caixinha longa vida não funciona.
+                Precisa de leite pasteurizado e não homogeneizado (confira o rótulo). Não use leite cru. Deixe na geladeira, sem agitar, por 24-48 horas num pote de boca larga. A gordura sobe e forma uma camada espessa, que você recolhe com colher. Leite de caixinha longa vida não funciona.
               </p>
             </li>
             <li className="faq-item">

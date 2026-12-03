@@ -85,7 +85,7 @@ export const faqSchema = {
       name: 'Alcachofra engorda?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Não. Uma alcachofra média cozida tem cerca de 47 kcal por 100g, é rica em fibra e praticamente livre de gordura. O que engorda é o acompanhamento — manteiga derretida, maionese ou molhos pesados que costumam vir junto. A alcachofra em si é um dos legumes mais leves que existem.',
+        text: 'Não. Alcachofra cozida tem cerca de 50 kcal por 100g, é rica em fibra e praticamente livre de gordura. O que engorda é o acompanhamento — manteiga derretida, maionese ou molhos pesados que costumam vir junto. A alcachofra em si é um dos legumes mais leves que existem.',
       },
     },
     {
@@ -232,7 +232,7 @@ export default function AlcachofraPt() {
             Alcachofra (<em>Cynara cardunculus</em> var. <em>scolymus</em>) é uma planta perene da família dos cardos (<em>Asteraceae</em>), nativa da região do Mediterrâneo. A parte comestível é a inflorescência — o botão de flor colhido antes de abrir, ainda fechado e compacto. Se deixada na planta, essa mesma estrutura vira uma flor roxa enorme, parecida com um cardo gigante. Ninguém come a flor aberta.
           </p>
           <p>
-            No Brasil, a maior parte da produção vem do interior de São Paulo — Ibiúna e região são conhecidas informalmente como a capital nacional da alcachofra, com clima de serra que favorece o cultivo. Fora dali, ela aparece principalmente em feiras maiores e supermercados de bairros com forte tradição italiana, já que faz parte da cozinha mediterrânea clássica.
+            No Brasil, a maior parte da produção vem do interior de São Paulo, principalmente de Piedade, conhecida como a capital nacional da alcachofra, com clima ameno que favorece o cultivo. Fora dali, ela aparece principalmente em feiras maiores e supermercados de bairros com forte tradição italiana, já que faz parte da cozinha mediterrânea clássica.
           </p>
           <p>
             O sabor é vegetal, levemente amargo, com um travo doce quase imperceptível — algumas pessoas descrevem como parecido com aspargo ou palmito. A textura muda bastante entre as partes: as folhas externas são fibrosas e você só come a base raspando com os dentes, enquanto o coração é macio como batata cozida.
@@ -270,13 +270,13 @@ export default function AlcachofraPt() {
           <h2 id="cinarina">O que é a cinarina</h2>
 
           <p>
-            Cinarina é o principal composto bioativo da alcachofra, presente principalmente nas folhas externas e no caule. É um ácido fenólico responsável, em boa parte, pelo sabor levemente amargo característico do legume.
+            Cinarina é o principal composto bioativo da alcachofra, presente principalmente nas folhas externas e no caule. É um composto fenólico que contribui para o sabor levemente amargo do legume.
           </p>
           <p>
             O efeito mais estudado da cinarina é sobre a produção de bile no fígado. Ela estimula a secreção biliar, o que ajuda na digestão de gorduras e é a base do uso tradicional da alcachofra — e do seu chá — como apoio digestivo depois de refeições pesadas.
           </p>
           <p>
-            Curiosidade sensorial: a cinarina também é responsável por um efeito conhecido como "água doce" — depois de comer alcachofra, muita gente sente um gosto adocicado ao beber água em seguida. O composto bloqueia temporariamente certos receptores de sabor amargo na língua, fazendo a água parecer mais doce do que é. Não é imaginação, é química de verdade.
+            Curiosidade sensorial: a cinarina também é responsável por um efeito conhecido como "água doce" — depois de comer alcachofra, muita gente sente um gosto adocicado ao beber água em seguida. A explicação mais aceita é que compostos da alcachofra inibem por um momento os receptores de sabor doce; quando a água lava a língua, eles voltam a responder e ela parece adocicada. Não é imaginação.
           </p>
           <p>
             A concentração de cinarina é maior nas folhas externas — que a maioria das pessoas descarta — do que no coração, que é a parte mais consumida. Isso significa que quem come só o coração está perdendo boa parte do composto ativo, ainda que ganhe em praticidade.
@@ -301,7 +301,7 @@ export default function AlcachofraPt() {
             A lista de benefícios que circula por aí costuma exagerar. Aqui ficam os que têm base em estudo publicado, com a ressalva de que boa parte da pesquisa usa extrato concentrado de folha, não a quantidade que se come numa refeição normal.
           </p>
           <p>
-            <strong>Digestão e fígado.</strong> É o uso mais tradicional e o mais estudado. A cinarina estimula produção de bile, o que ajuda a digerir gordura e é associado a alívio de sintomas de indigestão, como estufamento e desconforto após refeição pesada. Extratos de alcachofra são vendidos como suplemento hepático em vários países com base nesse mecanismo.
+            <strong>Digestão e fígado.</strong> É o uso mais tradicional e o mais estudado. A cinarina estimula produção de bile, o que ajuda a digerir gordura e é associado a alívio de sintomas de indigestão, como estufamento e desconforto após refeição pesada. Extratos de alcachofra são vendidos como suplemento hepático em vários países com base nesse mecanismo. Quem tem problema no fígado ou nas vias biliares, pedra na vesícula ou alergia a plantas da família das margaridas deve falar com um médico antes de usar chá ou extrato.
           </p>
           <p>
             <strong>Colesterol.</strong> Alguns estudos clínicos associam extrato de folha de alcachofra a redução modesta de colesterol total e LDL. O efeito é real, mas pequeno — não substitui tratamento nem dieta quando o colesterol está alto de verdade.
@@ -349,7 +349,7 @@ export default function AlcachofraPt() {
           <h2 id="comprar-guardar">Como comprar e guardar alcachofra</h2>
 
           <p>
-            Alcachofra fresca costuma custar entre R$ 6-12 por unidade em feiras e supermercados, variando por tamanho e época — a safra concentra no outono e inverno, quando o preço cai e a qualidade sobe. Fora de safra, fica mais cara e menos comum nas gôndolas.
+            Alcachofra fresca costuma custar entre R$ 6-12 por unidade em feiras e supermercados, variando por tamanho e época — no Brasil a safra costuma ir de julho a novembro, quando o preço cai e a qualidade sobe. Fora de safra, fica mais cara e menos comum nas gôndolas.
           </p>
           <p>
             Na hora de escolher, aperte levemente as folhas: devem estar bem fechadas e fazer um leve ruído, quase um range. O peso importa mais que o tamanho — prefira a que parece pesada para o volume, sinal de que está hidratada por dentro. Folhas abertas, murchas ou com pontas escurecidas indicam alcachofra que já perdeu frescor.
@@ -391,13 +391,13 @@ export default function AlcachofraPt() {
             <li className="faq-item">
               <p className="faq-q">Qual a diferença entre alcachofra e alcachofra-de-jerusalém?</p>
               <p className="faq-a">
-                São plantas diferentes que só dividem o nome popular. A alcachofra-de-jerusalém (topinambo) é um tubérculo da família do girassol, sem flor, folha ou coração — sabor entre batata e alcachofra, mas planta e uso completamente distintos.
+                São plantas diferentes que só dividem o nome popular. A alcachofra-de-jerusalém (topinambo) é um tubérculo da família do girassol, e o que se come é a raiz engrossada, sem botão de flor nem coração — sabor entre batata e alcachofra, mas planta e uso completamente distintos.
               </p>
             </li>
             <li className="faq-item">
               <p className="faq-q">Alcachofra engorda?</p>
               <p className="faq-a">
-                Não. Uma alcachofra média cozida tem cerca de 47 kcal por 100g, rica em fibra e quase sem gordura. O que engorda é o acompanhamento — manteiga, maionese ou molho pesado que costuma vir junto.
+                Não. Alcachofra cozida tem cerca de 50 kcal por 100g, rica em fibra e quase sem gordura. O que engorda é o acompanhamento — manteiga, maionese ou molho pesado que costuma vir junto.
               </p>
             </li>
             <li className="faq-item">

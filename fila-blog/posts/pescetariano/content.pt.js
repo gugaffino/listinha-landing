@@ -77,7 +77,7 @@ export const faqSchema = {
       name: 'É caro ser pescetariano no Brasil?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Depende do peixe. Sardinha, tilápia e peixes de água doce da região custam perto do preço do frango. Salmão, atum fresco e frutos do mar como camarão e polvo custam bem mais. Uma dieta pescetariana equilibrada, com peixe mais barato no dia a dia e peixe caro como exceção, não precisa custar mais que uma dieta com carne bovina de qualidade.',
+        text: 'Depende do peixe. Sardinha, tilápia e peixes da região custam perto do preço do frango. Salmão, atum fresco e frutos do mar como camarão e polvo custam bem mais. Uma dieta pescetariana equilibrada, com peixe mais barato no dia a dia e peixe caro como exceção, não precisa custar mais que uma dieta com carne bovina de qualidade.',
       },
     },
     {
@@ -267,8 +267,8 @@ export default function PescetarianoPt() {
 
           <h3>Peixes e frutos do mar</h3>
           <ul className="item-list">
-            <li><strong>Peixes de água doce e mais baratos:</strong> tilápia, sardinha, cavala, pescada</li>
-            <li><strong>Peixes de água salgada:</strong> salmão, atum, robalo, linguado</li>
+            <li><strong>Peixes mais baratos:</strong> tilápia, sardinha, cavala, pescada</li>
+            <li><strong>Peixes mais caros:</strong> salmão, atum fresco, robalo, linguado</li>
             <li><strong>Frutos do mar:</strong> camarão, lula, polvo, mexilhão, ostra</li>
             <li>Conservas: sardinha e atum em lata entram sem problema, e resolvem semana corrida</li>
           </ul>
@@ -362,7 +362,7 @@ export default function PescetarianoPt() {
 
           <h3>Mercúrio em peixes grandes</h3>
           <p>
-            Peixes maiores e mais no topo da cadeia alimentar — atum, cação, peixe-espada — acumulam mais mercúrio. Comer variado, alternando com peixes menores como sardinha e tilápia, resolve o problema. Depender só de atum enlatado todo dia é o cenário que gera preocupação real.
+            Peixes maiores e mais no topo da cadeia alimentar — atum, cação, peixe-espada — acumulam mais mercúrio. Comer variado, alternando com peixes menores como sardinha e tilápia, reduz bastante o risco. Gestantes, quem amamenta e crianças devem evitar os peixes grandes e seguir orientação médica. Depender só de atum enlatado todo dia é o cenário que gera preocupação real.
           </p>
 
           <h3>Preço do peixe de qualidade</h3>

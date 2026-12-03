@@ -69,7 +69,7 @@ export const faqSchema = {
       name: 'How do you make heavy cream at home?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'You need unhomogenized milk — raw or cream-top milk from a small dairy or farmers market. Let it sit in the fridge, undisturbed, for 24-48 hours in a wide container. The fat rises and forms a thick layer on top, which you skim off with a spoon. Regular homogenized milk from a carton will not separate this way.',
+        text: 'You need pasteurized, non-homogenized (cream-top) milk. Skip raw milk, which can carry harmful bacteria. Let it sit in the fridge, undisturbed, for 24-48 hours in a wide container. The fat rises and forms a thick layer on top, which you skim off with a spoon. Regular homogenized milk from a carton will not separate this way.',
       },
     },
     {
@@ -219,7 +219,7 @@ export default function HeavyCreamEn() {
           <h2 id="what-is-it">What heavy cream is</h2>
 
           <p>
-            Heavy cream is the layer of fat that separates from unhomogenized milk once it sits undisturbed. In raw or cream-top milk, the fat globules are lighter than the rest of the liquid and naturally rise to the surface. Industrially, the process is sped up with a centrifuge, but the underlying physics is the same.
+            Heavy cream is the layer of fat that separates from unhomogenized milk once it sits undisturbed. In non-homogenized milk, the fat globules are lighter than the rest of the liquid and naturally rise to the surface. Industrially, the process is sped up with a centrifuge, but the underlying physics is the same.
           </p>
           <p>
             In practice, that means a thick, pourable cream, white to pale yellow, that typically runs 36-40% milk fat in the US (some labels group heavy cream and heavy whipping cream together at this range). After separation, it is pasteurized so it keeps longer in the fridge.
@@ -250,7 +250,7 @@ export default function HeavyCreamEn() {
           <h2 id="at-home">How to make cream at home</h2>
 
           <p>
-            Making cream at home needs one specific thing: unhomogenized milk, usually raw or cream-top milk from a small dairy or farmers market. Regular homogenized milk from a carton will not work — the homogenization process breaks up the fat globules and stops them from separating.
+            Making cream at home needs one specific thing: unhomogenized milk, meaning pasteurized cream-top milk from a dairy or farmers market. Skip raw milk, which can carry harmful bacteria. Regular homogenized milk from a carton will not work — the homogenization process breaks up the fat globules and stops them from separating.
           </p>
           <p>
             With the right milk, the process is simple: pour it into a wide container and refrigerate it, undisturbed, for 24-48 hours. The fat rises and forms a thick layer on top, which you skim off with a spoon and keep in a sealed container. It looks like a trick the first time, but it is just physics — fat is lighter than the liquid underneath.
@@ -348,7 +348,7 @@ export default function HeavyCreamEn() {
             <li className="faq-item">
               <p className="faq-q">How do you make heavy cream at home?</p>
               <p className="faq-a">
-                You need unhomogenized milk — raw or cream-top, from a small dairy or farmers market. Refrigerate it undisturbed for 24-48 hours in a wide container, then skim off the thick layer that rises to the top. Regular carton milk will not separate this way.
+                You need pasteurized, non-homogenized (cream-top) milk, not raw milk. Refrigerate it undisturbed for 24-48 hours in a wide container, then skim off the thick layer that rises to the top. Regular carton milk will not separate this way.
               </p>
             </li>
             <li className="faq-item">

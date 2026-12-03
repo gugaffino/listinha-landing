@@ -93,7 +93,7 @@ export const faqSchema = {
       name: '¿Un refrigerador organizado realmente ahorra dinero?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Sí, de forma directa. Cuando ves lo que tienes, compras menos cosas duplicadas y usas más antes de que se dañen. En América Latina y el Caribe se pierde cerca del 11,6% de los alimentos disponibles, unos 330 kg por persona al año, según la FAO — buena parte queda olvidada al fondo del estante hasta pasar de punto.',
+        text: 'Sí, de forma directa. Cuando ves lo que tienes, compras menos cosas duplicadas y usas más antes de que se dañen. Buena parte de lo que se tira en casa es comida olvidada al fondo del estante.',
       },
     },
   ],
@@ -194,7 +194,7 @@ export default function OrganizarRefrigeradorEs() {
             <p>
               <strong>Organizar el refrigerador</strong> funciona cuando separas por temperatura, no por espacio libre.
               Los estantes de arriba y la puerta son las zonas más calientes — para salsas, condimentos y sobras de vida corta.
-              Los estantes de abajo son los más fríos — para carne, pescado y lácteos, que necesitan más frío para durar.
+              Los estantes de abajo son los más fríos — para carne, pescado y pollo, que necesitan más frío para durar.
             </p>
           </div>
 
@@ -231,10 +231,10 @@ export default function OrganizarRefrigeradorEs() {
             Abriste el refrigerador seguro de que había lechuga, moviste tres estantes y te rendiste. Dos semanas después la encontraste — líquida, al fondo del cajón. Eso no es mala suerte. Es un refrigerador sin sistema.
           </p>
           <p>
-            En América Latina y el Caribe se pierde cerca del 11,6% de los alimentos disponibles, unos 330 kg por persona al año, según datos de la FAO. Una parte importante de esa pérdida ocurre en el consumo doméstico, no antes en la cadena de producción. La causa más común no es comida que se dañó por accidente — es un producto comprado sin plan de uso, olvidado detrás de otro en el estante equivocado.
+            Buena parte de la comida que termina en la basura de casa se compró con buena intención y se olvidó antes de usarse. La causa más común no es comida que se dañó por accidente — es un producto comprado sin plan de uso, olvidado detrás de otro en el estante equivocado.
           </p>
           <p>
-            En números que se sienten en el bolsillo, la FAO calcula esa pérdida regional en 150.000 millones de dólares al año. Es dinero ya gastado en comida que nunca llegó al plato. Organizar por zona de temperatura resuelve buena parte del problema, porque el alimento correcto en el lugar correcto dura más y se mantiene visible.
+            En el bolsillo, es dinero ya gastado en comida que nunca llegó al plato. Organizar por zona de temperatura resuelve buena parte del problema, porque el alimento correcto en el lugar correcto dura más y se mantiene visible.
           </p>
 
           {/* ANTES DE ORGANIZAR */}
@@ -325,7 +325,7 @@ export default function OrganizarRefrigeradorEs() {
           </p>
           <ul className="item-list">
             <li><strong>Llenarlo demasiado:</strong> el aire frío necesita circular. Un refrigerador atascado hasta arriba genera una zona tibia en el medio, incluso con el termostato bien ajustado.</li>
-            <li><strong>Guardar comida caliente:</strong> una olla recién retirada de la estufa calienta todo a su alrededor y obliga al compresor a trabajar más. Deja que la comida llegue a temperatura ambiente antes de guardarla.</li>
+            <li><strong>Guardar comida caliente:</strong> una olla recién retirada de la estufa calienta todo a su alrededor y obliga al compresor a trabajar más. Espera solo a que baje el vapor y guárdala en recipientes bajos: la comida preparada no debe pasar más de 2 horas fuera del refrigerador.</li>
             <li><strong>Dejar solo lo de adelante visible:</strong> si el producto nuevo siempre va al frente y el viejo queda escondido atrás, solo reaparece cuando ya no sirve.</li>
             <li><strong>Huevos en la puerta:</strong> es la zona más caliente e inestable, aunque el compartimento de fábrica sugiera lo contrario.</li>
           </ul>
@@ -375,7 +375,7 @@ export default function OrganizarRefrigeradorEs() {
             <li className="faq-item">
               <p className="faq-q">¿Un refrigerador organizado realmente ahorra dinero?</p>
               <p className="faq-a">
-                Sí. Cuando ves lo que tienes, compras menos cosas duplicadas y usas más antes de que se dañen. En la región se pierde cerca del 11,6% de los alimentos disponibles cada año, según la FAO — buena parte queda olvidada hasta pasar de punto.
+                Sí. Cuando ves lo que tienes, compras menos cosas duplicadas y usas más antes de que se dañen. Buena parte de lo que se tira en casa es comida olvidada hasta pasar de punto.
               </p>
             </li>
           </ul>

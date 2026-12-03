@@ -45,7 +45,7 @@ export const faqSchema = {
       name: 'Quanto um casal gasta de mercado por mês?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A compra mensal de uma casa de 2 pessoas fica entre R$ 1.200 e R$ 1.800, segundo levantamento FIPE/IBGE de 2024. O valor varia com o quanto vocês cozinham em casa, se compram carne toda semana e se seguem lista ou vão "de cabeça" — ir sem lista costuma custar cerca de 27% a mais por compra.',
+        text: 'Não existe número oficial pra casal. Como estimativa de planejamento, reserve algo entre R$ 1.200 e R$ 1.800 por mês e ajuste depois do primeiro mês. O valor varia com a cidade, o quanto vocês cozinham em casa, se compram carne toda semana e se seguem lista.',
       },
     },
     {
@@ -194,7 +194,7 @@ export default function ListaCasalPt() {
             <p>
               Uma <strong>lista de compras para casal</strong> divide o que compra toda semana (hortifruti, carne fresca, pão, laticínios) do que compra uma vez por mês (arroz, feijão, óleo, limpeza).
               A regra prática é comprar perecíveis pra 4-5 dias, não pra semana inteira — em quantidade de 2 pessoas, pacote "tamanho família" estraga antes de acabar.
-              Uma casa de 2 pessoas gasta entre <strong>R$ 1.200 e R$ 1.800 por mês</strong> com bom planejamento.
+              Como estimativa de planejamento, uma casa de 2 pessoas pode reservar entre <strong>R$ 1.200 e R$ 1.800 por mês</strong>, ajustando à cidade e à rotina.
             </p>
           </div>
 
@@ -291,13 +291,13 @@ export default function ListaCasalPt() {
           <h2 id="quanto-custa">Quanto custa por mês</h2>
 
           <p>
-            A compra mensal de uma casa de 2 pessoas fica entre <strong>R$ 1.200 e R$ 1.800</strong>, segundo levantamento FIPE/IBGE de 2024. A variação depende de quanto vocês cozinham em casa versus pedem delivery, e se compram carne nobre ou cortes mais em conta.
+            Não existe número oficial pra casal. Como estimativa de planejamento, a compra do mês de uma casa de 2 pessoas fica entre <strong>R$ 1.200 e R$ 1.800</strong>. A variação depende de quanto vocês cozinham em casa versus pedem delivery, e se compram carne nobre ou cortes mais em conta.
           </p>
           <p>
-            Um dado que pesa nessa conta: ir ao mercado sem lista custa em média <strong>27% a mais</strong> por compra do que ir com lista pronta. Em uma casa que gasta R$ 1.500 por mês, isso equivale a mais de R$ 400 por ano só de item comprado por impulso — 3 a 5 itens não planejados por ida ao mercado, segundo pesquisa de comportamento de compra. Separar a <a href="/pt/blog/lista-de-compras-mercado">lista por categoria</a> antes de sair de casa já corta boa parte disso.
+            Um hábito pesa nessa conta: ir ao mercado sem lista costuma encher o carrinho de item que ninguém planejou. Separar a <a href="/pt/blog/lista-de-compras-mercado">lista por categoria</a> antes de sair de casa já corta boa parte disso.
           </p>
           <p>
-            Comparar com delivery ajuda a colocar em perspectiva: um ticket médio de jantar por aplicativo fica entre R$ 55 e R$ 90. Cozinhar em casa sai, em média, 65% mais barato que pedir — e a diferença mensal entre um casal que cozinha e um que pede com frequência costuma superar o valor da compra do mês inteiro.
+            Comparar com delivery ajuda a colocar em perspectiva: um jantar por aplicativo, com taxa de entrega, costuma sair bem mais caro que o mesmo prato feito em casa — e a diferença mensal entre um casal que cozinha e um que pede com frequência costuma superar o valor da compra do mês inteiro.
           </p>
 
           {/* DIVIDIR */}
@@ -332,7 +332,7 @@ export default function ListaCasalPt() {
           <h2 id="desperdicio" className="img-above">Erros que fazem sobrar (e estragar) comida</h2>
 
           <p>
-            O Brasil desperdiça cerca de 46 milhões de toneladas de alimento por ano, e um terço disso acontece dentro de casa, não na cadeia de produção. Pra um casal, o desperdício doméstico médio fica entre R$ 1.000 e R$ 1.400 por ano — o preço de uma viagem de fim de semana, jogado fora aos poucos.
+            As famílias brasileiras desperdiçam, em média, cerca de 129 kg de comida por ano, segundo pesquisa da Embrapa com a FGV. Pra um casal, é dinheiro jogado fora aos poucos.
           </p>
           <p>
             <strong>Erro 1: comprar tamanho família achando que rende mais barato.</strong> Rende mais barato por grama, não pelo que efetivamente vira comida no prato. Se metade estraga antes de ser usado, o preço por grama deixou de importar.
@@ -353,7 +353,7 @@ export default function ListaCasalPt() {
             <li className="faq-item">
               <p className="faq-q">Quanto um casal gasta de mercado por mês?</p>
               <p className="faq-a">
-                Entre R$ 1.200 e R$ 1.800, segundo FIPE/IBGE 2024. O valor varia com o quanto vocês cozinham em casa e se seguem lista — ir sem lista costuma custar cerca de 27% a mais por compra.
+                Não existe número oficial. Como estimativa de planejamento, entre R$ 1.200 e R$ 1.800, ajustando à cidade, ao quanto vocês cozinham em casa e à rotina.
               </p>
             </li>
             <li className="faq-item">

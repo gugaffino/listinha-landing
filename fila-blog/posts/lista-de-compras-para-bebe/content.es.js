@@ -45,7 +45,7 @@ export const faqSchema = {
       name: '¿Cuánto cuesta en realidad la canastilla de un recién nacido?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Varía mucho según el país, la marca y lo que ya tengas en casa. Como referencia regional, los artículos grandes nuevos — cuna, coche, silla de auto — suelen costar entre US$500 y US$1.500 en total en América Latina, con diferencias importantes según impuestos de importación de cada país. Sumando ropa, pañales e higiene para los primeros meses, una canastilla funcional básica ronda entre US$800 y US$2.500. Comprar artículos usados puede bajar ese costo hasta la mitad.',
+        text: 'Varía mucho según el país, la marca y lo que ya tengas en casa. Como referencia regional, los artículos grandes nuevos — cuna, coche, silla de auto — suelen costar entre US$500 y US$1.500 en total en América Latina, con diferencias importantes según impuestos de importación de cada país. Sumando ropa, pañales e higiene para los primeros meses, una canastilla funcional básica ronda entre US$800 y US$2.500. Comprar artículos usados puede bajar bastante ese costo.',
       },
     },
     {
@@ -61,7 +61,7 @@ export const faqSchema = {
       name: '¿Hay que comprar todo nuevo o se puede usar artículos de segunda mano?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Cuna, coche y ropa pueden ser de segunda mano sin problema, siempre que estén en buen estado y dentro del plazo de seguridad indicado por el fabricante. La silla de auto es la excepción: cómprala nueva, porque el plástico pierde resistencia con el tiempo y no hay forma de saber si una silla usada ya sufrió un impacto que comprometió su estructura.',
+        text: 'Coche, ropa y cuna pueden ser de segunda mano si están en buen estado, sin piezas faltantes o rotas. En la cuna, revisa que cumpla las normas de seguridad vigentes. La silla de auto es la excepción: cómprala nueva, porque el plástico pierde resistencia con el tiempo y no hay forma de saber si una silla usada ya sufrió un impacto que comprometió su estructura.',
       },
     },
     {
@@ -256,7 +256,8 @@ export default function ListaDeComprasParaBebeEs() {
             <strong>Cuarto y mobiliario.</strong> La base para armar el espacio del bebé, aunque sea un rincón del cuarto principal.
           </p>
           <ul className="item-list">
-            <li><strong>Cuna</strong> con colchón firme e impermeable</li>
+            <li><strong>Cuna</strong> que cumpla las normas de seguridad vigentes, con colchón firme y a la medida</li>
+              <li><strong>Sueño seguro:</strong> el bebé duerme boca arriba, sin almohada, protector de cuna, manta suelta ni peluches</li>
             <li><strong>Cambiador</strong> o cómoda con superficie para cambiar pañales</li>
             <li><strong>Lámpara</strong> de luz baja para el cambio nocturno</li>
             <li><strong>Monitor de bebé</strong> con audio o video</li>
@@ -291,8 +292,8 @@ export default function ListaDeComprasParaBebeEs() {
             <strong>Alimentación.</strong> Sin importar si es lactancia o fórmula, algunos artículos aplican para todos.
           </p>
           <ul className="item-list">
-            <li><strong>Mamadera</strong> (útil para agua o leche extraída aunque sea lactancia)</li>
-            <li><strong>Cepillo</strong> para limpiar mamadera y chupete</li>
+            <li><strong>Vasito o mamadera</strong> para leche extraída o fórmula, según indique el pediatra (con lactancia exclusiva el bebé no necesita agua)</li>
+            <li><strong>Cepillo</strong> de limpieza, si vas a usar mamadera</li>
             <li><strong>Baberos</strong> y paños de tela</li>
             <li><strong>Fórmula infantil</strong>, si corresponde — confirma con el pediatra antes de comprar de más</li>
           </ul>
@@ -330,7 +331,7 @@ export default function ListaDeComprasParaBebeEs() {
             Sumando ropa para los primeros tres meses, pañales e higiene básica, una canastilla funcional ronda entre US$800 y US$2.500 en total como referencia regional. Esos mismos tres artículos grandes también cargan con la mayor parte del presupuesto — suelen representar más de la mitad del gasto total.
           </p>
           <p>
-            Comprarlos de segunda mano o en ferias de intercambio puede bajar ese costo hasta la mitad, siempre que el artículo esté dentro del plazo de seguridad indicado por el fabricante. La silla de auto es la excepción: cómprala nueva, porque el plástico pierde resistencia con el tiempo.
+            Comprar la cuna y el coche de segunda mano puede bajar bastante ese costo, siempre que estén completos, sin daños y cumplan las normas de seguridad. La silla de auto es la excepción: cómprala nueva, porque el plástico pierde resistencia con el tiempo.
           </p>
 
           {/* BOLSO DE MATERNIDAD */}
@@ -377,7 +378,7 @@ export default function ListaDeComprasParaBebeEs() {
             <li className="faq-item">
               <p className="faq-q">¿Cuánto cuesta en realidad la canastilla de un recién nacido?</p>
               <p className="faq-a">
-                Varía mucho según el país. Como referencia regional, los artículos grandes nuevos — cuna, coche, silla de auto — suelen costar entre US$500 y US$1.500, y sumando ropa, pañales e higiene, una canastilla funcional básica ronda entre US$800 y US$2.500. Los artículos usados pueden bajar ese costo hasta la mitad.
+                Varía mucho según el país. Como referencia regional, los artículos grandes nuevos — cuna, coche, silla de auto — suelen costar entre US$500 y US$1.500, y sumando ropa, pañales e higiene, una canastilla funcional básica ronda entre US$800 y US$2.500. Los artículos usados pueden bajar bastante ese costo.
               </p>
             </li>
             <li className="faq-item">
@@ -389,7 +390,7 @@ export default function ListaDeComprasParaBebeEs() {
             <li className="faq-item">
               <p className="faq-q">¿Hay que comprar todo nuevo o se puede usar artículos de segunda mano?</p>
               <p className="faq-a">
-                Cuna, coche y ropa pueden ser de segunda mano, siempre en buen estado y dentro del plazo de seguridad del fabricante. La silla de auto es la excepción: cómprala nueva, porque el plástico pierde resistencia con el tiempo.
+                Coche, ropa y cuna pueden ser de segunda mano si están en buen estado, sin piezas faltantes o rotas. En la cuna, revisa que cumpla las normas de seguridad vigentes. La silla de auto es la excepción: cómprala nueva, porque el plástico pierde resistencia con el tiempo.
               </p>
             </li>
             <li className="faq-item">

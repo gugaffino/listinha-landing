@@ -61,7 +61,7 @@ export const faqSchema = {
       name: 'Jejum intermitente é seguro pra todo mundo?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Não. Gestantes, pessoas com histórico de transtorno alimentar e quem usa insulina ou outros medicamentos que dependem do horário das refeições não devem começar sem acompanhamento médico ou nutricional. Fora esses casos, ainda vale conversar com um profissional antes de mudar a rotina alimentar.',
+        text: 'Não. Gestantes, lactantes, menores de 18 anos, pessoas com diabetes ou histórico de transtorno alimentar e quem usa insulina ou outros medicamentos que dependem do horário das refeições não devem começar sem acompanhamento médico ou nutricional. Fora esses casos, ainda vale conversar com um profissional antes de mudar a rotina alimentar.',
       },
     },
     {
@@ -383,7 +383,7 @@ export default function CardapioJejumIntermitentePt() {
           <ul className="item-list">
             <li>Café com leite ou açúcar</li>
             <li>Suco de fruta, mesmo sem açúcar adicionado</li>
-            <li>Refrigerante — inclusive o "zero"</li>
+            <li>Refrigerante comum (o "zero" quase não tem caloria, mas muitos protocolos também cortam)</li>
             <li>Chiclete com açúcar</li>
             <li>Qualquer coisa que você comeu pensando "é só um pedacinho"</li>
           </ul>
@@ -567,7 +567,7 @@ export default function CardapioJejumIntermitentePt() {
               <div className="tip-body">
                 <strong>Confundir sede com fome</strong>
                 <span>
-                  Boa parte da fome das primeiras horas de jejum é desidratação disfarçada.
+                  Parte da fome das primeiras horas de jejum pode ser sede.
                   Um copo de água resolve mais do que parece.
                 </span>
               </div>
@@ -654,8 +654,7 @@ export default function CardapioJejumIntermitentePt() {
             <li className="faq-item">
               <p className="faq-q">Jejum intermitente é seguro pra todo mundo?</p>
               <p className="faq-a">
-                Não. <strong>Gestantes, pessoas com histórico de transtorno alimentar</strong> e
-                quem usa insulina ou outros medicamentos que dependem do horário das refeições
+                Não. <strong>Gestantes, lactantes, menores de 18 anos, pessoas com diabetes ou histórico de transtorno alimentar</strong> e quem usa insulina ou outros medicamentos que dependem do horário das refeições
                 não devem começar sem acompanhamento médico ou nutricional.
               </p>
             </li>

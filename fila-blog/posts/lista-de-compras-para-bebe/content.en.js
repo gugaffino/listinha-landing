@@ -45,7 +45,7 @@ export const faqSchema = {
       name: 'How much does a newborn registry actually cost?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'It varies a lot by brand and what you already own, but the big-ticket gear alone — crib, stroller, car seat — commonly runs $2,000 to $4,000 new. Add clothing, diapers, and hygiene items for the first three months and a functional starter registry lands somewhere around $2,500 to $5,000 total. Secondhand gear and hand-me-down clothes cut that by up to half.',
+        text: 'It varies a lot by brand and what you already own, but the big-ticket gear alone — crib, stroller, car seat — commonly runs $2,000 to $4,000 new. Add clothing, diapers, and hygiene items for the first three months and a functional starter registry lands somewhere around $2,500 to $5,000 total. Secondhand gear and hand-me-down clothes can cut that considerably.',
       },
     },
     {
@@ -61,7 +61,7 @@ export const faqSchema = {
       name: 'Can you buy secondhand baby gear, or does it need to be new?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Crib, stroller, and clothing can be secondhand without issue, as long as they are in good condition and within the manufacturer\'s safety expiration. Car seats are the exception — buy new. Plastic weakens over time, and there is no way to know if a used seat already absorbed an impact that compromised it.',
+        text: 'Stroller, clothing, and crib can be secondhand if they are in good condition with no missing or broken parts. Check that the crib meets current safety standards. Car seats are the exception — buy new. Plastic weakens over time, and there is no way to know if a used seat already absorbed an impact that compromised it.',
       },
     },
     {
@@ -256,7 +256,8 @@ export default function ListaDeComprasParaBebeEn() {
             <strong>Nursery and furniture.</strong> The base setup for the baby's space, even if it is just a corner of the main bedroom.
           </p>
           <ul className="item-list">
-            <li><strong>Crib</strong> with a firm, waterproof mattress</li>
+            <li><strong>Crib</strong> that meets current safety standards, with a firm mattress that fits it</li>
+              <li><strong>Safe sleep:</strong> baby sleeps on the back, with no pillow, bumper, loose blanket, or stuffed toy</li>
             <li><strong>Changing table</strong> or dresser with a changing pad</li>
             <li><strong>Night light</strong> for low-light diaper changes</li>
             <li><strong>Baby monitor</strong> with audio or video</li>
@@ -291,7 +292,7 @@ export default function ListaDeComprasParaBebeEn() {
             <strong>Feeding.</strong> Regardless of breastfeeding or formula, a few items apply across the board.
           </p>
           <ul className="item-list">
-            <li><strong>Bottles</strong> (useful for pumped milk or water even if breastfeeding)</li>
+            <li><strong>Bottles or feeding cups</strong> for pumped milk or formula, as your pediatrician advises (exclusively breastfed babies do not need water)</li>
             <li><strong>Bottle and nipple brush</strong></li>
             <li><strong>Bibs</strong> and burp cloths</li>
             <li><strong>Formula</strong>, if applicable — check with the pediatrician before stocking up</li>
@@ -327,7 +328,7 @@ export default function ListaDeComprasParaBebeEn() {
             The total varies a lot, but realistic ranges exist. Big-ticket gear — crib, stroller, car seat — commonly runs $2,000 to $4,000 new, depending on brand and features. Add clothing for the first three months, diapers, and hygiene basics, and a functional starter registry lands around $2,500 to $5,000 total.
           </p>
           <p>
-            Those same three big-ticket items also carry most of the budget weight — they typically make up over half the total registry cost. Buying them secondhand or through a consignment sale cuts that by up to half, as long as the item is within the manufacturer's safety expiration window.
+            Those same three big-ticket items also carry most of the budget weight — they typically make up over half the total registry cost. Buying the crib and stroller secondhand can cut that considerably, as long as they are complete, undamaged, and meet current safety standards.
           </p>
           <p>
             Car seats are the one exception to buying secondhand: get this new. Plastic weakens over time, and there is no way to know whether a used seat already absorbed an impact that compromised its structure.
@@ -377,7 +378,7 @@ export default function ListaDeComprasParaBebeEn() {
             <li className="faq-item">
               <p className="faq-q">How much does a newborn registry actually cost?</p>
               <p className="faq-a">
-                It varies by brand and what you already own, but big-ticket gear alone — crib, stroller, car seat — commonly runs $2,000 to $4,000 new. Add clothing, diapers, and hygiene items and a functional starter registry lands around $2,500 to $5,000. Secondhand gear cuts that by up to half.
+                It varies by brand and what you already own, but big-ticket gear alone — crib, stroller, car seat — commonly runs $2,000 to $4,000 new. Add clothing, diapers, and hygiene items and a functional starter registry lands around $2,500 to $5,000. Secondhand gear can cut that considerably.
               </p>
             </li>
             <li className="faq-item">
@@ -389,7 +390,7 @@ export default function ListaDeComprasParaBebeEn() {
             <li className="faq-item">
               <p className="faq-q">Can you buy secondhand baby gear, or does it need to be new?</p>
               <p className="faq-a">
-                Crib, stroller, and clothing can be secondhand, as long as they are in good condition and within the manufacturer's safety expiration. Car seats are the exception — buy new, since plastic weakens over time.
+                Stroller, clothing, and crib can be secondhand if they are in good condition with no missing or broken parts. Check that the crib meets current safety standards. Car seats are the exception — buy new, since plastic weakens over time.
               </p>
             </li>
             <li className="faq-item">

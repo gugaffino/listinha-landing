@@ -228,7 +228,7 @@ export default function AlimentosAlcalinosPt() {
           <h2 id="o-que-sao">O que são alimentos alcalinos</h2>
 
           <p>
-            A classificação vem de uma ideia chamada teoria do resíduo ácido-alcalino (PRAL, na sigla em inglês). Depois que um alimento é digerido e metabolizado, ele deixa para trás um resíduo mineral. Se esse resíduo é rico em potássio, magnésio e cálcio, o alimento entra na lista dos alcalinos. Se é rico em fósforo e enxofre, entra na lista dos ácidos.
+            A classificação vem da hipótese do resíduo ácido-alcalino. O índice mais usado pra estimar isso é o PRAL (carga ácida renal potencial, na sigla em inglês). Depois que um alimento é digerido e metabolizado, ele deixa para trás um resíduo mineral. Se esse resíduo é rico em potássio, magnésio e cálcio, o alimento entra na lista dos alcalinos. Se é rico em fósforo e enxofre, entra na lista dos ácidos.
           </p>
           <p>
             Verduras, frutas e a maior parte dos legumes caem no primeiro grupo. Carne, ovo, laticínio, grão refinado e açúcar caem no segundo. É por isso que o limão — ácido no copo, sem dúvida — aparece do lado alcalino da lista: o que importa não é o pH do alimento cru, é o resíduo que ele deixa depois.
@@ -253,7 +253,7 @@ export default function AlimentosAlcalinosPt() {
           <h2 id="ciencia" className="img-above">O que a ciência realmente diz</h2>
 
           <p>
-            O pH do sangue humano fica entre 7,35 e 7,45. Sair muito dessa faixa, pra qualquer lado, é uma emergência médica — não uma consequência da última refeição. Pulmões e rins ajustam esse equilíbrio em minutos, o tempo todo, independente do que está no prato. Nenhum alimento, por mais alcalino que seja no papel, muda esse número.
+            O pH do sangue humano fica entre 7,35 e 7,45. Sair muito dessa faixa, pra qualquer lado, é uma emergência médica — não uma consequência da última refeição. O sangue tem sistemas tampão, e pulmões e rins regulam esse equilíbrio o tempo todo, independente do que está no prato. Nenhum alimento, por mais alcalino que seja no papel, muda esse número.
           </p>
           <p>
             O que a dieta pode alterar é o pH da urina, e só temporariamente. Isso mede o que o rim está descartando naquele momento, não o estado geral do corpo. Uma fita de teste de urina alcalina não significa que você "desintoxicou" nada — significa que você comeu verdura no almoço.
@@ -310,9 +310,9 @@ export default function AlimentosAlcalinosPt() {
             Fora da seção de hortifruti, a lista fica mais curta. A maioria dos grãos e proteínas é classificada como neutra ou ácida — mas alguns nomes específicos aparecem do lado alcalino:
           </p>
           <ul className="item-list">
-            <li><strong>Amêndoas</strong>, a oleaginosa mais citada como alcalina</li>
+            <li><strong>Amêndoas</strong>, muito citadas como alcalinas, embora algumas tabelas as coloquem do lado ácido</li>
             <li><strong>Quinoa</strong>, entre os poucos grãos considerados neutros a alcalinos</li>
-            <li><strong>Lentilha</strong>, com ressalvas — varia conforme a fonte consultada</li>
+            <li><strong>Lentilha</strong> aparece em algumas listas, mas pelo cálculo PRAL tende ao lado ácido</li>
             <li><strong>Azeite de oliva</strong>, usado como gordura de base nas versões da dieta</li>
           </ul>
           <p>
@@ -331,7 +331,7 @@ export default function AlimentosAlcalinosPt() {
             <li><strong>Laticínios</strong>, como leite e queijo</li>
             <li><strong>Grãos refinados</strong>, como arroz branco e farinha branca</li>
             <li><strong>Açúcar refinado</strong> e doces</li>
-            <li><strong>Café</strong> e álcool</li>
+            <li><strong>Café</strong> e álcool, nas listas populares da dieta (as tabelas divergem)</li>
           </ul>
           <p>
             Uma dieta que elimina esse grupo inteiro sem substituição planejada corre risco real de faltar proteína, ferro, cálcio e vitamina B12. O ponto não é abolir esses alimentos — é equilibrar o prato com mais verdura e fruta ao redor deles.
