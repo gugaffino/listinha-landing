@@ -1402,7 +1402,7 @@ Ao construir um cluster pra uma nova página:
 
 ### 73. `cardapio jejum intermitente` → `/blog/cardapio-jejum-intermitente`
 
-- **Status:** RESERVADA. Post já escrito na branch `recuperado/cardapio-jejum-intermitente`, aguardando publicação. Não escrever de novo
+- **Status:** CORRIGIDA em 2026-12-03. As branches `recuperado/cardapio-jejum-intermitente`, `-original` e `-2` continham conteúdo reescrito por outras sessões que não tinham o texto original — nenhuma batia com o post de fato publicado (verificado via `git diff` contra o commit original `d6e4b86`, centenas de linhas divergentes em cada uma). O conteúdo correto, restaurado byte-a-byte do commit original, está na branch `recuperado/cardapio-jejum-intermitente-exato`. As três branches antigas não devem ser mescladas.
 
 - **Fonte primária:** ✓ CSV (vol 1.900, KD 22, Informational)
 - **Score:** 1900 / 22 = 86.4
@@ -1412,12 +1412,12 @@ Ao construir um cluster pra uma nova página:
 | Keyword secundária | Fonte |
 |---|---|
 | jejum intermitente o que comer | (inventado) |
-| cardápio jejum intermitente 16x8 | (inventado) |
-| cardápio jejum intermitente 7 dias | (inventado) |
-| jejum intermitente cardápio para iniciantes | (inventado) |
-| o que quebra o jejum intermitente | (inventado) |
-| jejum intermitente lista de compras | (inventado) |
-| janela de alimentação o que comer | (inventado) |
+| jejum intermitente 16/8 cardápio | (inventado) |
+| o que comer para quebrar o jejum | (inventado) |
+| jejum intermitente café da manhã | (inventado) |
+| cardápio jejum intermitente semanal | (inventado) |
+| jejum intermitente emagrece | (inventado) |
+| quem não pode fazer jejum intermitente | (inventado) |
 
 ---
 
