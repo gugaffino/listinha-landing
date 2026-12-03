@@ -1464,6 +1464,25 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 76. `lista de comidas para piquenique simples` → `/blog/lista-de-comidas-para-piquenique-simples`
+
+- **Fonte primária:** ✓ CSV (vol 1.600, KD 21, Informational)
+- **Score:** 1600 / 21 = 76.2
+- **Usada na página:** `/blog/lista-de-comidas-para-piquenique-simples`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| lista de compras para praia 3 dias comida | ✓ CSV (vol 260, KD 12) |
+| lista de compras de comida para levar para praia | ✓ CSV (vol 210, KD 9) |
+| comida fácil para piquenique | (inventado) |
+| o que levar para piquenique | (inventado) |
+| piquenique em família o que comprar | (inventado) |
+| snacks para piquenique que não estragam no calor | (inventado) |
+| lista de piquenique pra imprimir | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:

@@ -1272,6 +1272,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'lista-de-comidas-para-piquenique-simples',
+    tag: { pt: 'Lista de compras', en: 'Shopping list', es: 'Lista de compras' },
+    title: {
+      pt: 'Lista de piquenique simples: o que levar pra comer',
+      en: 'Simple Picnic Food List: What to Pack and How Much',
+      es: 'Lista de comida para picnic: qué llevar y cuánto comprar',
+    },
+    description: {
+      pt: 'Lista de comidas para piquenique simples: o que levar que não estraga no calor, quanto comprar por pessoa e como montar a cesta sem esquecer nada no caminho.',
+      en: 'A simple picnic food list: what actually holds up in the heat, how much to pack per person, and the things everyone forgets before they leave the house.',
+      es: 'Lista de comida para un picnic sencillo: qué aguanta el calor, cuánto comprar por persona y lo que casi siempre se olvida antes de salir hacia el parque.',
+    },
+    img: 'https://images.pexels.com/photos/410727/pexels-photo-410727.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Caderno com lista escrita ao lado de biscoitos sobre mesa de madeira rústica',
+    date: '2026-11-23',
+    dateLabel: 'Nov 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
