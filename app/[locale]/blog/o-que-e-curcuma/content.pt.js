@@ -396,7 +396,13 @@ export default function CurcumaPt() {
           </ul>
 
           <div className="blog-author">
-            <div className="blog-author-info">
+            <div className="blog-author-avatar" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </div>
+            <div>
               <p className="blog-author-name">Gus</p>
               <p className="blog-author-bio">
                 Fundador do Mise. Faz mercado toda semana e ainda esquece ingrediente às vezes.
@@ -406,22 +412,24 @@ export default function CurcumaPt() {
           </div>
 
           <div className="blog-cta reveal">
-            <p className="blog-cta-title">Cúrcuma na despensa. Pimenta preta do lado. Lista pronta.</p>
-            <p className="blog-cta-desc">
+            <h2>Cúrcuma na despensa. Pimenta preta do lado. Lista pronta.</h2>
+            <p>
               Com o Mise, você sabe o que tem na <a href="/pt/funcionalidades/despensa">despensa</a> antes de ir ao mercado — e monta a{' '}
               <a href="/pt/funcionalidades/lista-de-compras">lista de compras</a> sem esquecer o que acabou.
             </p>
-            <a
-              href="https://listinha-puce.vercel.app"
-              className="btn btn-primary btn-lg"
-              target="_blank"
-              rel="noopener"
-            >
-              Comece grátis
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M5 12h14M13 5l7 7-7 7" />
-              </svg>
-            </a>
+            <div className="actions">
+              <a
+                href="https://listinha-puce.vercel.app"
+                className="btn btn-primary btn-lg"
+                target="_blank"
+                rel="noopener"
+              >
+                Comece grátis
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
           </div>
 
           <a href="#top" className="back-to-top" aria-label="Voltar ao topo">Voltar ao topo ↑</a>
@@ -438,10 +446,8 @@ export default function CurcumaPt() {
             <span className="brand-name">Mise</span>
           </a>
           <p className="footer-copy">© 2026 Mise. Feito com cuidado no Brasil.</p>
-          <nav className="footer-links" aria-label="Links do rodapé">
-            <a href="/pt/blog" className="footer-link">Blog</a>
-            <a href="/pt/funcionalidades" className="footer-link">Funcionalidades</a>
-          </nav>
+          <a href="/pt/blog" className="footer-link">Blog</a>
+          <a href="/pt/funcionalidades" className="footer-link">Funcionalidades</a>
         </div>
       </footer>
     </>

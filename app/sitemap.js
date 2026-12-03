@@ -81,6 +81,7 @@ const BLOG_POSTS = [
   { slug: 'o-que-e-chalota', locales: ['pt', 'en', 'es'] },
   { slug: 'ginger-ale', locales: ['pt', 'en', 'es'] },
   { slug: 'lista-de-comidas-para-piquenique-simples', locales: ['pt', 'en', 'es'] },
+  { slug: 'o-que-e-gim', locales: ['pt', 'en', 'es'] },
 ]
 
 export default function sitemap() {

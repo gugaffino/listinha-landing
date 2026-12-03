@@ -1317,8 +1317,6 @@ Ao construir um cluster pra uma nova página:
 
 ### 69. `gim` → `/blog/o-que-e-gim`
 
-- **Status:** RESERVADA. Post já escrito na branch `recuperado/o-que-e-gim`, aguardando publicação. Não escrever de novo
-
 - **Fonte primária:** ✓ CSV (vol 18.100, KD 30, Informational + Transactional)
 - **Score:** 18100 / 30 = 603.3
 - **Usada na página:** `/blog/o-que-e-gim`

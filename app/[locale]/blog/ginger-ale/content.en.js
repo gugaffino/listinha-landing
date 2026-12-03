@@ -394,7 +394,13 @@ export default function GingerAleEn() {
           </ul>
 
           <div className="blog-author">
-            <div className="blog-author-info">
+            <div className="blog-author-avatar" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </div>
+            <div>
               <p className="blog-author-name">Gus</p>
               <p className="blog-author-bio">
                 Founder of Mise. Grocery shops every week and still forgets an ingredient sometimes.
@@ -404,22 +410,24 @@ export default function GingerAleEn() {
           </div>
 
           <div className="blog-cta reveal">
-            <p className="blog-cta-title">Ginger ale in the pantry. Lime right next to it. List already made.</p>
-            <p className="blog-cta-desc">
+            <h2>Ginger ale in the pantry. Lime right next to it. List already made.</h2>
+            <p>
               With Mise, you know what is in your <a href="/en/funcionalidades/despensa">pantry</a> before you head to the store — and build your{' '}
               <a href="/en/funcionalidades/lista-de-compras">shopping list</a> without forgetting what ran out.
             </p>
-            <a
-              href="https://listinha-puce.vercel.app"
-              className="btn btn-primary btn-lg"
-              target="_blank"
-              rel="noopener"
-            >
-              Start free
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M5 12h14M13 5l7 7-7 7" />
-              </svg>
-            </a>
+            <div className="actions">
+              <a
+                href="https://listinha-puce.vercel.app"
+                className="btn btn-primary btn-lg"
+                target="_blank"
+                rel="noopener"
+              >
+                Start free
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
           </div>
 
           <a href="#top" className="back-to-top" aria-label="Back to top">Back to top ↑</a>
@@ -436,10 +444,8 @@ export default function GingerAleEn() {
             <span className="brand-name">Mise</span>
           </a>
           <p className="footer-copy">© 2026 Mise. Made with care in Brazil.</p>
-          <nav className="footer-links" aria-label="Footer links">
-            <a href="/en/blog" className="footer-link">Blog</a>
-            <a href="/en/funcionalidades" className="footer-link">Features</a>
-          </nav>
+          <a href="/en/blog" className="footer-link">Blog</a>
+          <a href="/en/funcionalidades" className="footer-link">Features</a>
         </div>
       </footer>
     </>

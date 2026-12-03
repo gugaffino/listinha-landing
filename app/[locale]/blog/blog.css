@@ -135,6 +135,11 @@
 }
 .blog-cta .actions { position: relative; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
 
+/* the CTA sits inside .prose: keep article heading and link styles out of it */
+.prose .blog-cta h2 { margin: 0 0 12px; padding-top: 0; border-top: none; color: var(--papel); }
+.prose .blog-cta p a { color: var(--verde-broto); }
+.prose .blog-cta p a:hover { color: var(--papel); }
+
 /* ─── BLOG: INLINE CTA (mid-article) ─── */
 .blog-inline-cta {
   background: var(--verde-claro);
