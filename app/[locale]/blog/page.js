@@ -1272,6 +1272,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'cardapio-jejum-intermitente',
+    tag: { pt: 'Organização', en: 'Organization', es: 'Organización' },
+    title: {
+      pt: 'Cardápio de jejum intermitente: exemplo pronto de 7 dias',
+      en: 'Intermittent Fasting Meal Plan: A Real 7-Day Example',
+      es: 'Menú de ayuno intermitente: ejemplo real de 7 días',
+    },
+    description: {
+      pt: 'Cardápio de jejum intermitente com 7 dias de refeições prontas, o que comer na janela, o que evitar e como virar isso em lista de compras sem complicação.',
+      en: 'A 7-day intermittent fasting meal plan with real meals, what to eat in your eating window, what to skip, and how to turn it into one simple grocery list.',
+      es: 'Menú de ayuno intermitente con 7 días de comidas reales, qué comer en la ventana de alimentación, qué evitar y cómo armar tu lista de compras sin complicarte.',
+    },
+    img: 'https://images.pexels.com/photos/12499380/pexels-photo-12499380.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Mesa de madeira com fatias de maçã, tabela de calorias e um copo de água — planejamento de jejum intermitente',
+    date: '2026-11-20',
+    dateLabel: 'Nov 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

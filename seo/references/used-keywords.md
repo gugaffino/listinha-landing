@@ -1402,7 +1402,8 @@ Ao construir um cluster pra uma nova página:
 
 ### 73. `cardapio jejum intermitente` → `/blog/cardapio-jejum-intermitente`
 
-- **Status:** RESERVADA. Post já escrito na branch `recuperado/cardapio-jejum-intermitente`, aguardando publicação. Não escrever de novo
+- **Status:** RESERVADA. Post fiel ao conteúdo original (sessão que escreveu o post pela primeira vez) está na branch `recuperado/cardapio-jejum-intermitente-fiel`, aguardando publicação. Não escrever de novo.
+- **Nota de limpeza:** existem também as branches `recuperado/cardapio-jejum-intermitente`, `recuperado/cardapio-jejum-intermitente-2`, `recuperado/cardapio-jejum-intermitente-exato` e `recuperado/cardapio-jejum-intermitente-original`, criadas por sessões sem acesso ao conteúdo real — o texto delas (título, FAQ, imagem de capa) diverge do post original. Recomenda-se revisar e apagar essas branches depois de publicar a `-fiel`.
 
 - **Fonte primária:** ✓ CSV (vol 1.900, KD 22, Informational)
 - **Score:** 1900 / 22 = 86.4
