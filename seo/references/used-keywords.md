@@ -1548,8 +1548,6 @@ Ao construir um cluster pra uma nova página:
 
 - **Status:** RESERVADA. Post já escrito na branch `recuperado/o-que-e-nata`, aguardando publicação. Não escrever de novo
 
-- **Status:** RESERVADA. Não publicada no master ainda — texto na branch `recuperado/o-que-e-nata`.
-
 - **Fonte primária:** ✓ CSV (vol 1.900, KD 26, Informational)
 - **Score:** 1900 / 26 = 73.1
 - **Usada na página:** `/blog/o-que-e-nata`
@@ -1561,7 +1559,6 @@ Ao construir um cluster pra uma nova página:
 | nata é a mesma coisa que creme de leite fresco | (inventado) |
 | como fazer nata em casa | (inventado) |
 | diferença entre nata e chantilly | (inventado) |
-| o que é natas | (variante do mesmo tema, texto alternativo em `recuperado/o-que-e-natas`) |
 
 ---
 
