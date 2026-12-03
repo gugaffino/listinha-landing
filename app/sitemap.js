@@ -79,6 +79,7 @@ const BLOG_POSTS = [
   { slug: 'vinagre-balsamico', locales: ['pt', 'en', 'es'] },
   { slug: 'lista-de-aniversario-o-que-comprar', locales: ['pt'] },
   { slug: 'o-que-e-chalota', locales: ['pt', 'en', 'es'] },
+  { slug: 'lista-de-comidas-para-piquenique-simples', locales: ['pt', 'en', 'es'] },
 ]
 
 export default function sitemap() {

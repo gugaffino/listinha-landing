@@ -1272,6 +1272,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'lista-de-comidas-para-piquenique-simples',
+    tag: { pt: 'Lista de compras', en: 'Shopping List', es: 'Lista de compras' },
+    title: {
+      pt: 'Lista de comidas para piquenique simples: o que levar',
+      en: 'Picnic Food List: What to Pack and How Much to Bring',
+      es: 'Lista de comida para picnic simple: qué llevar y cuánto',
+    },
+    description: {
+      pt: 'Lista de comidas para piquenique simples por categoria, com quantidade por pessoa e dica de isopor pra nada estragar no calor de verão. Sem receita chique.',
+      en: 'A simple picnic food list by category, how much to pack per person, and how to keep the cooler cold so nothing spoils in the heat. No fancy recipes required.',
+      es: 'Lista de comida para un picnic simple por categoría, cuánto llevar por persona y cómo guardar todo en la hielera para que nada se dañe con el calor del verano.',
+    },
+    img: 'https://images.pexels.com/photos/8845104/pexels-photo-8845104.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Mulher anotando lista de piquenique em caderno sobre a bancada da cozinha',
+    date: '2026-12-03',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
