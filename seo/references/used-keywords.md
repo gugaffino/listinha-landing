@@ -1464,7 +1464,26 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
-### 76. `lista de comidas para piquenique simples` → `/blog/lista-de-comidas-para-piquenique-simples`
+### 76. `ginger ale` → `/blog/ginger-ale`
+
+- **Fonte primária:** ✓ CSV (vol 8.100, KD 21, Informational + Transactional)
+- **Score:** 8100 / 21 = 385.7
+- **Usada na página:** `/blog/ginger-ale`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| ginger ale o que é | (inventado) |
+| ginger ale tem álcool | (inventado) |
+| ginger ale faz mal | (inventado) |
+| ginger ale sabor | (inventado) |
+| ginger ale onde comprar no brasil | (inventado) |
+| ginger ale substituto na receita | (inventado) |
+| ginger ale drink receita | (inventado) |
+
+---
+
+### 77. `lista de comidas para piquenique simples` → `/blog/lista-de-comidas-para-piquenique-simples`
 
 - **Fonte primária:** ✓ CSV (vol 1.600, KD 21, Informational)
 - **Score:** 1600 / 21 = 76.2
