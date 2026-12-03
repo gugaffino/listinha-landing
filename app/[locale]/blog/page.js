@@ -1272,6 +1272,25 @@ const posts = [
     dateLabel: 'Nov 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'ginger-ale',
+    tag: { pt: 'Bebidas', en: 'Drinks', es: 'Bebidas' },
+    title: {
+      pt: 'Ginger ale: o que é, tem álcool e como usar na cozinha',
+      en: 'Ginger Ale: What It Is, Alcohol Content, and How to Use It',
+      es: 'Ginger ale: qué es, si tiene alcohol y cómo usarlo',
+    },
+    description: {
+      pt: 'Ginger ale é o refrigerante de gengibre que vira mixer e remédio caseiro pra enjoo. Veja a diferença da ginger beer, se tem álcool e como usar na cozinha.',
+      en: 'Ginger ale is the pale soda used as a cocktail mixer and stomach remedy. See the real difference from ginger beer, its alcohol content, and how to use it.',
+      es: 'El ginger ale es el refresco de jengibre usado como mixer y remedio casero. La diferencia con la ginger beer, si tiene alcohol y cómo usarlo en la cocina.',
+    },
+    img: 'https://images.pexels.com/photos/12987271/pexels-photo-12987271.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Copo de ginger ale gaseificado com gelo, bebida amarelada clara e borbulhante',
+    date: '2026-12-03',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

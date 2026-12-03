@@ -1464,6 +1464,25 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 76. `ginger ale` → `/blog/ginger-ale`
+
+- **Fonte primária:** ✓ CSV (vol 8.100, KD 21, Informational + Transactional)
+- **Score:** 8100 / 21 = 385.7
+- **Usada na página:** `/blog/ginger-ale`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| ginger ale o que é | (inventado) |
+| ginger ale tem álcool | (inventado) |
+| ginger ale faz mal | (inventado) |
+| ginger ale sabor | (inventado) |
+| ginger ale onde comprar no brasil | (inventado) |
+| ginger ale substituto na receita | (inventado) |
+| ginger ale drink receita | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:
