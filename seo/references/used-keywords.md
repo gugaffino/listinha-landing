@@ -1500,6 +1500,71 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 78. `o que é alcachofra` → `/blog/o-que-e-alcachofra`
+
+- **Status:** RESERVADA. Post já escrito na branch `recuperado/o-que-e-alcachofra`, aguardando publicação. Não escrever de novo
+
+- **Fonte primária:** ✓ CSV (vol 1.900, KD 21, Informational)
+- **Score:** 1900 / 21 = 90.5
+- **Usada na página:** `/blog/o-que-e-alcachofra`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| alcachofra o que é | (inventado) |
+| alcachofra benefícios | (inventado) |
+| alcachofra para que serve | (inventado) |
+| alcachofra como cozinhar | (inventado) |
+| coração de alcachofra | (inventado) |
+| alcachofra em conserva | (inventado) |
+| alcachofra onde comprar | (inventado) |
+| chá de alcachofra para que serve | (inventado) |
+
+---
+
+### 79. `lista de compras para bebe` → `/blog/lista-de-compras-para-bebe`
+
+- **Status:** RESERVADA. Post já escrito na branch `recuperado/lista-de-compras-para-bebe`, aguardando publicação. Não escrever de novo
+
+- **Fonte primária:** ✓ CSV (vol 390, KD 10, Informational)
+- **Score:** 390 / 10 = 39
+- **Usada na página:** `/blog/lista-de-compras-para-bebe`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| lista de compras do bebe | ✓ CSV (vol 260, KD 14) |
+| lista de compras para recem nascido | ✓ CSV (vol 260, KD 19) |
+| lista de recem nascido o que comprar | ✓ CSV (vol 260, KD 20) |
+| lista de compras enxoval bebe | ✓ CSV (vol 210, KD 18) |
+| lista de o que comprar para o bebe | ✓ CSV (vol 210, KD 12) |
+| lista de compras para bebe enxoval | ✓ CSV (vol 170, KD 10) |
+| lista para compra de enxoval de bebe | ✓ CSV (vol 140, KD 18) |
+| lista de compras para bebê recém nascido | ✓ CSV (vol 110, KD 18) |
+
+---
+
+### 80. `o que é nata` → `/blog/o-que-e-nata`
+
+- **Status:** RESERVADA. Post já escrito na branch `recuperado/o-que-e-nata`, aguardando publicação. Não escrever de novo
+
+- **Status:** RESERVADA. Não publicada no master ainda — texto na branch `recuperado/o-que-e-nata`.
+
+- **Fonte primária:** ✓ CSV (vol 1.900, KD 26, Informational)
+- **Score:** 1900 / 26 = 73.1
+- **Usada na página:** `/blog/o-que-e-nata`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que é natas | ✓ CSV (vol 2.400, KD 19) |
+| nata é a mesma coisa que creme de leite fresco | (inventado) |
+| como fazer nata em casa | (inventado) |
+| diferença entre nata e chantilly | (inventado) |
+| o que é natas | (variante do mesmo tema, texto alternativo em `recuperado/o-que-e-natas`) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:
