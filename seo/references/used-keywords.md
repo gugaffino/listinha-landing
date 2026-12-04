@@ -1562,6 +1562,27 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 81. `lista de compras excel` → `/blog/lista-de-compras-excel`
+
+- **Fonte primária:** ✓ CSV (vol 260, KD 8, Informational + Transactional)
+- **Score:** 260 / 8 = 32.5
+- **Usada na página:** `/blog/lista-de-compras-excel`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| excel lista de compras | ✓ CSV (vol 110, KD 10) |
+| lista de compras para editar e imprimir | ✓ CSV (vol 170, KD 18) |
+| modelo de lista de compras | ✓ CSV (vol 320, KD 28) |
+| modelos de lista de compras | ✓ CSV (vol 170, KD 26) |
+| modelo lista de compras | ✓ CSV (vol 110, KD 27) |
+| modelos de listas de compras | ✓ CSV (vol 140, KD 23) |
+| lista de compras de supermercado para imprimir | ✓ CSV (vol 110, KD 10) |
+| lista de compras planilha google sheets | (inventado) |
+| como organizar lista de compras no celular | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:

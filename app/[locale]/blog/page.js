@@ -1337,6 +1337,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'lista-de-compras-excel',
+    tag: { pt: 'Lista de compras', en: 'Shopping List', es: 'Lista de compras' },
+    title: {
+      pt: 'Lista de compras em Excel: modelo grátis pra copiar',
+      en: 'The Grocery List Spreadsheet: A Free Template to Copy',
+      es: 'Lista de compras en Excel: plantilla gratis para copiar',
+    },
+    description: {
+      pt: 'Lista de compras em Excel com colunas prontas pra copiar, como organizar por categoria e checkbox — e o momento em que a planilha dá mais trabalho do que ajuda.',
+      en: 'A grocery list spreadsheet template with ready columns, how to sort it by category, add checkboxes, and when it starts costing more time than it saves.',
+      es: 'Lista de compras en Excel con columnas listas para copiar, cómo ordenarla por categoría y agregar casillas — y el momento en que la hoja da más trabajo que ayuda.',
+    },
+    img: 'https://images.pexels.com/photos/5191391/pexels-photo-5191391.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Mãos escrevendo em bloco de notas uma lista de compras antes de ir ao mercado',
+    date: '2026-12-04',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
