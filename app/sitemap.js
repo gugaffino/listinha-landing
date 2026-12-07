@@ -83,6 +83,7 @@ const BLOG_POSTS = [
   { slug: 'lista-de-comidas-para-piquenique-simples', locales: ['pt', 'en', 'es'] },
   { slug: 'o-que-e-gim', locales: ['pt', 'en', 'es'] },
   { slug: 'lista-de-compras-excel', locales: ['pt', 'en', 'es'] },
+  { slug: 'polpa-de-tomate', locales: ['pt', 'en', 'es'] },
 ]
 
 export default function sitemap() {

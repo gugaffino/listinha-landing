@@ -1583,6 +1583,25 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 82. `polpa de tomate` → `/blog/polpa-de-tomate`
+
+- **Fonte primária:** ✓ CSV (vol 880, KD 10, Informational)
+- **Score:** 880 / 10 = 88
+- **Usada na página:** `/blog/polpa-de-tomate`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que é polpa de tomate | (inventado) |
+| polpa de tomate é a mesma coisa que extrato | (inventado) |
+| diferença entre polpa extrato e molho de tomate | (inventado) |
+| polpa de tomate como usar na cozinha | (inventado) |
+| polpa de tomate caseira receita | (inventado) |
+| polpa de tomate onde comprar | (inventado) |
+| polpa de tomate depois de aberta como guardar | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:

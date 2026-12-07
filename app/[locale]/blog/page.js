@@ -1356,6 +1356,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'polpa-de-tomate',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'Polpa de tomate: o que é e qual a diferença do extrato',
+      en: 'Tomato Puree vs. Tomato Paste: What Is the Difference',
+      es: 'Pulpa de tomate: qué es y su diferencia con el concentrado',
+    },
+    description: {
+      pt: 'Polpa de tomate não é a mesma coisa que extrato ou molho. Veja a diferença entre os três, como usar na receita certa, fazer em casa e guardar depois de aberta.',
+      en: 'Tomato puree, paste, crushed tomatoes, and sauce look alike but are not interchangeable. The difference, how to swap one for another, and how to store each.',
+      es: 'La pulpa de tomate no es lo mismo que el concentrado o la salsa. La diferencia entre los tres, cómo usar cada uno, prepararla en casa y guardarla ya abierta.',
+    },
+    img: 'https://images.pexels.com/photos/6611594/pexels-photo-6611594.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Potes de vidro com conservas caseiras organizados em estante de madeira',
+    date: '2026-12-07',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
