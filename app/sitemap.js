@@ -84,6 +84,7 @@ const BLOG_POSTS = [
   { slug: 'o-que-e-gim', locales: ['pt', 'en', 'es'] },
   { slug: 'lista-de-compras-excel', locales: ['pt', 'en', 'es'] },
   { slug: 'polpa-de-tomate', locales: ['pt', 'en', 'es'] },
+  { slug: 'lista-de-compras-para-casal', locales: ['pt', 'en', 'es'] },
 ]
 
 export default function sitemap() {

@@ -1375,6 +1375,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'lista-de-compras-para-casal',
+    tag: { pt: 'Lista de compras', en: 'Shopping List', es: 'Lista de compras' },
+    title: {
+      pt: 'Lista de compras para casal: guia com quantidades certas',
+      en: 'Grocery List for Two: Quantities That Actually Work',
+      es: 'Lista de compras para pareja: cantidades que sí funcionan',
+    },
+    description: {
+      pt: 'Lista de compras para casal com quantidades pra 2 pessoas: o que comprar na semana, o que comprar no mês, quanto custa e como dividir sem duplicar.',
+      en: 'A grocery list built for two: what to buy weekly vs. monthly, real quantities per category, a realistic monthly budget, and how to split it.',
+      es: 'Lista de compras para pareja con cantidades para 2 personas: qué comprar cada semana y cada mes, cuánto cuesta y cómo dividirla sin duplicar.',
+    },
+    img: 'https://images.pexels.com/photos/5427305/pexels-photo-5427305.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Casal cozinhando junto em cozinha clara',
+    date: '2026-12-08',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

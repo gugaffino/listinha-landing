@@ -493,7 +493,6 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
-
 ### 26. `espinafre beneficios` → `/blog/espinafre-beneficios`
 
 - **Fonte primária:** ✓ CSV (vol 3.600, KD 22, Informational)
@@ -1335,8 +1334,6 @@ Ao construir um cluster pra uma nova página:
 ---
 
 ### 70. `lista de compras para casal` → `/blog/lista-de-compras-para-casal`
-
-- **Status:** RESERVADA. Post já escrito na branch `recuperado/lista-de-compras-para-casal`, aguardando publicação. Não escrever de novo
 
 - **Fonte primária:** ✓ CSV (vol 480, KD 17, Informational)
 - **Score:** 480 / 17 = 28.2
