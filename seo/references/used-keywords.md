@@ -1599,6 +1599,25 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 83. `leite condensado calorias` → `/blog/leite-condensado-calorias`
+
+- **Fonte primária:** ✓ CSV (vol 2.400, KD 23, Informational)
+- **Score:** 2400 / 23 = 104.3
+- **Usada na página:** `/blog/leite-condensado-calorias`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| leite condensado engorda | (inventado) |
+| leite condensado faz mal | (inventado) |
+| quantas calorias tem uma colher de leite condensado | (inventado) |
+| leite condensado light calorias | (inventado) |
+| leite condensado aberto quanto tempo dura | (inventado) |
+| doce de leite ou leite condensado diferença | (inventado) |
+| leite condensado caseiro receita | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:

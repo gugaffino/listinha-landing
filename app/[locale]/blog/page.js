@@ -1394,6 +1394,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'leite-condensado-calorias',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'Leite condensado: quantas calorias tem (e vale a pena)',
+      en: 'Condensed Milk Calories: What You Actually Get Per Spoon',
+      es: 'Leche condensada: cuántas calorías tiene por cucharada',
+    },
+    description: {
+      pt: 'Leite condensado tem cerca de 60 calorias por colher de sopa cheia, ~310 por 100g. Veja a versão light, se engorda de verdade e como usar sem exagerar.',
+      en: 'Sweetened condensed milk has about 60 calories per tablespoon, ~320 per 100g. See the light version, whether it causes weight gain, and how to use it well.',
+      es: 'La leche condensada tiene unas 60 calorías por cucharada llena, ~320 por 100g. Mira la versión light, si engorda de verdad y cómo usarla sin exagerar.',
+    },
+    img: 'https://images.pexels.com/photos/37377279/pexels-photo-37377279.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Leite, queijo, pão e ovos organizados sobre mesa de madeira — básicos de despensa com laticínios',
+    date: '2026-12-09',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
