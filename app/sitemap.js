@@ -86,6 +86,7 @@ const BLOG_POSTS = [
   { slug: 'polpa-de-tomate', locales: ['pt', 'en', 'es'] },
   { slug: 'lista-de-compras-para-casal', locales: ['pt', 'en', 'es'] },
   { slug: 'leite-condensado-calorias', locales: ['pt', 'en', 'es'] },
+  { slug: 'organizar-geladeira', locales: ['pt', 'en', 'es'] },
 ]
 
 export default function sitemap() {

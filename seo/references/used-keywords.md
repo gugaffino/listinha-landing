@@ -1355,8 +1355,6 @@ Ao construir um cluster pra uma nova página:
 
 ### 71. `organizar geladeira` → `/blog/organizar-geladeira`
 
-- **Status:** RESERVADA. Post já escrito na branch `recuperado/organizar-geladeira`, aguardando publicação. Não escrever de novo
-
 - **Fonte primária:** ✓ CSV (vol 880, KD 19, Score = 46.3, Informational)
 - **Usada na página:** `/blog/organizar-geladeira`
 - **Cluster:**
