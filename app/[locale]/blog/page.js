@@ -1432,6 +1432,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'lista-de-compras-hortifruti',
+    tag: { pt: 'Lista de compras', en: 'Shopping List', es: 'Lista de compras' },
+    title: {
+      pt: 'Lista de compras hortifruti: guia prático sem desperdício',
+      en: 'Produce Shopping List: How to Buy Without the Waste',
+      es: 'Lista de compras de frutas y verduras sin desperdicio',
+    },
+    description: {
+      pt: 'Lista de compras hortifruti pra organizar frutas, verduras e legumes por categoria, escolher com frescor no mercado e guardar certo quando chegar em casa.',
+      en: 'A produce shopping list that groups fruit, vegetables, and leafy greens by category, how to pick for freshness at the store, and how to store it so it lasts.',
+      es: 'Lista de compras de frutas y verduras por categoría, cómo elegirlas frescas en el mercado y cómo guardarlas en casa para que no se echen a perder rápido.',
+    },
+    img: 'https://images.pexels.com/photos/6658686/pexels-photo-6658686.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Banca de mercado com bananas, romãs e frutas variadas em exposição colorida',
+    date: '2026-12-11',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

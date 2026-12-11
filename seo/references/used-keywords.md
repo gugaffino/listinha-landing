@@ -1616,18 +1616,32 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 84. `lista de compras hortifruti` → `/blog/lista-de-compras-hortifruti`
+
+- **Fonte primária:** ✓ CSV (vol 110, KD 13, Informational)
+- **Score:** 110 / 13 = 8.46
+- **Usada na página:** `/blog/lista-de-compras-hortifruti`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| lista de compras alimentos | ✓ CSV (vol 170, KD 16) |
+| como escolher frutas e verduras frescas | (inventado) |
+| hortifruti o que comprar | (inventado) |
+| lista de feira frutas e verduras | (inventado) |
+| frutas e verduras da estação lista | (inventado) |
+| como montar lista de hortifruti sem desperdício | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:
 
 | Keyword | Vol | KD | Intenção |
 |---|---|---|---|
-| lista de compras saudavel | 590 | 12 | Informational |
-| lista de compras para casa nova | 880 | 16 | Informational |
-| lista de compras hortifruti | 110 | 13 | Informational |
 | lista de compras limpeza | 140 | 17 | Informational |
 | o que comprar no mercado | 320 | 20 | Informational |
-| lista de compras mercado | 12.100 | 23 | Informational |
 
 ---
 
