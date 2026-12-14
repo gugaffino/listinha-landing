@@ -1451,6 +1451,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'lista-de-compras-limpeza',
+    tag: { pt: 'Lista de compras', en: 'Shopping List', es: 'Lista de compras' },
+    title: {
+      pt: 'Lista de compras de limpeza: o que não pode faltar em casa',
+      en: 'Cleaning Supplies Shopping List: What Every Home Needs',
+      es: 'Lista de compras de limpieza: lo que no puede faltar',
+    },
+    description: {
+      pt: 'Lista de compras de limpeza por categoria: banheiro, cozinha, multiuso e roupa. Quanto custa por mês, o que você compra em dobro e como guardar sem bagunça.',
+      en: 'A cleaning supplies list by room: bathroom, kitchen, all-purpose, and laundry. See the monthly cost, what you keep buying twice, and how to store it all.',
+      es: 'Lista de compras de limpieza por zona: baño, cocina, multiuso y ropa. Cuánto cuesta al mes, qué compras por duplicado y cómo guardarlo todo sin desorden.',
+    },
+    img: 'https://images.pexels.com/photos/4124939/pexels-photo-4124939.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Carrinho de compras vazio em corredor de supermercado',
+    date: '2026-12-14',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

@@ -1634,13 +1634,32 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 85. `lista de compras limpeza` → `/blog/lista-de-compras-limpeza`
+
+- **Fonte primária:** ✓ CSV (vol 140, KD 17, Informational)
+- **Score:** 140 / 17 = 8.24
+- **Usada na página:** `/blog/lista-de-compras-limpeza`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| produtos de limpeza lista de compras | ✓ CSV (vol 170, KD 15) |
+| lista de compras produtos de limpeza | ✓ CSV (vol 140, KD 13) |
+| lista de produtos de limpeza essenciais | (inventado) |
+| o que não pode faltar na limpeza de casa | (inventado) |
+| lista de limpeza doméstica mensal | (inventado) |
+| como organizar produtos de limpeza embaixo da pia | (inventado) |
+| produtos de limpeza multiuso quais comprar | (inventado) |
+| quanto custa a limpeza da casa por mês | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:
 
 | Keyword | Vol | KD | Intenção |
 |---|---|---|---|
-| lista de compras limpeza | 140 | 17 | Informational |
 | o que comprar no mercado | 320 | 20 | Informational |
 
 ---

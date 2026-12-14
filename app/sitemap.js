@@ -88,6 +88,7 @@ const BLOG_POSTS = [
   { slug: 'leite-condensado-calorias', locales: ['pt', 'en', 'es'] },
   { slug: 'organizar-geladeira', locales: ['pt', 'en', 'es'] },
   { slug: 'lista-de-compras-hortifruti', locales: ['pt', 'en', 'es'] },
+  { slug: 'lista-de-compras-limpeza', locales: ['pt', 'en', 'es'] },
 ]
 
 export default function sitemap() {
