@@ -1497,8 +1497,6 @@ Ao construir um cluster pra uma nova página:
 
 ### 78. `o que é alcachofra` → `/blog/o-que-e-alcachofra`
 
-- **Status:** RESERVADA. Post já escrito na branch `recuperado/o-que-e-alcachofra`, aguardando publicação. Não escrever de novo
-
 - **Fonte primária:** ✓ CSV (vol 1.900, KD 21, Informational)
 - **Score:** 1900 / 21 = 90.5
 - **Usada na página:** `/blog/o-que-e-alcachofra`
