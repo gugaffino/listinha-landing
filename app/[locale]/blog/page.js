@@ -1471,6 +1471,25 @@ const posts = [
     locales: ['pt', 'en', 'es'],
   },
   {
+    slug: 'o-que-comprar-no-mercado',
+    tag: { pt: 'Lista de compras', en: 'Shopping List', es: 'Lista de compras' },
+    title: {
+      pt: 'O que comprar no mercado: lista essencial por categoria',
+      en: 'Grocery Staples: What to Buy Every Trip, by Category',
+      es: 'Qué comprar en el súper: lista esencial por categoría',
+    },
+    description: {
+      pt: 'Nem toda lista de compras muda toda semana. Veja os itens que sempre voltam ao carrinho, por categoria, e como escolher os frescos sem perder tempo no mercado.',
+      en: 'Not every grocery list changes each week. See the staples that show up in nearly every cart, organized by category, and how to pick the freshest ones fast.',
+      es: 'No toda lista de compras cambia cada semana. Mira los productos que siempre vuelven al carrito, por categoría, y cómo elegir los más frescos sin perder tiempo.',
+    },
+    img: 'https://images.pexels.com/photos/4124939/pexels-photo-4124939.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Carrinho de compras em corredor colorido de supermercado, cheio de produtos variados',
+    date: '2026-12-16',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
+  {
     slug: 'o-que-e-alcachofra',
     tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
     title: {

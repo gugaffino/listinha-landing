@@ -1652,13 +1652,29 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 86. `o que comprar no mercado` → `/blog/o-que-comprar-no-mercado`
+
+- **Fonte primária:** ✓ CSV (vol 320, KD 20, Informational)
+- **Score:** 320 / 20 = 16
+- **Usada na página:** `/blog/o-que-comprar-no-mercado`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que comprar na feira | ✓ CSV (vol 170, KD 21) |
+| o que comprar | ✓ CSV (vol 590, KD 22) |
+| como fazer compras | ✓ CSV (vol 170, KD 28) |
+| itens essenciais de mercado | (inventado) |
+| produtos que nunca podem faltar na despensa | (inventado) |
+| como escolher frutas e verduras frescas no mercado | (inventado) |
+| o que sempre comprar no mercado | (inventado) |
+| lista de compras essenciais | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
-Do cluster restante em `seo/blog-keywords.csv` — alto volume, baixo KD, ainda sem página:
-
-| Keyword | Vol | KD | Intenção |
-|---|---|---|---|
-| o que comprar no mercado | 320 | 20 | Informational |
+Nenhuma primária de alto score sem uso no momento — próximo post deve revarrer `seo/blog-keywords.csv` por keywords ainda não marcadas acima.
 
 ---
 
