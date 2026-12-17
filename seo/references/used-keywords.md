@@ -1517,8 +1517,6 @@ Ao construir um cluster pra uma nova página:
 
 ### 79. `lista de compras para bebe` → `/blog/lista-de-compras-para-bebe`
 
-- **Status:** RESERVADA. Post já escrito na branch `recuperado/lista-de-compras-para-bebe`, aguardando publicação. Não escrever de novo
-
 - **Fonte primária:** ✓ CSV (vol 390, KD 10, Informational)
 - **Score:** 390 / 10 = 39
 - **Usada na página:** `/blog/lista-de-compras-para-bebe`
