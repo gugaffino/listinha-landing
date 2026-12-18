@@ -241,7 +241,19 @@ export default function QuesoCottageEs() {
           </p>
 
           {/* RICOTA DIFERENCIA */}
-          <h2 id="ricota-diferencia">Cottage o ricota: la diferencia real</h2>
+          <div className="h2-img-block">
+            <img
+              src="https://images.pexels.com/photos/543733/pexels-photo-543733.jpeg?auto=compress&cs=tinysrgb&w=760&h=380"
+              alt="Tabla con quesos variados, aceitunas y galletas — comparación de quesos frescos"
+              className="blog-inline-img"
+              width="760"
+              height="380"
+              loading="lazy"
+            />
+            <p className="blog-img-credit">Foto: Foodie Factor / Pexels</p>
+          </div>
+
+          <h2 id="ricota-diferencia" className="img-above">Cottage o ricota: la diferencia real</h2>
 
           <p>
             La confusión es normal porque ambos son blancos, frescos y se venden en potes parecidos en la sección de lácteos. Pero el origen es distinto.
@@ -308,7 +320,19 @@ export default function QuesoCottageEs() {
           </p>
 
           {/* COMPRAR Y GUARDAR */}
-          <h2 id="comprar-guardar">Cómo comprarlo y conservarlo en el refrigerador</h2>
+          <div className="h2-img-block">
+            <img
+              src="https://images.pexels.com/photos/20489330/pexels-photo-20489330.jpeg?auto=compress&cs=tinysrgb&w=760&h=380"
+              alt="Estantes de supermercado con quesos y yogures variados en la sección de lácteos"
+              className="blog-inline-img"
+              width="760"
+              height="380"
+              loading="lazy"
+            />
+            <p className="blog-img-credit">Foto: fajri nugroho / Pexels</p>
+          </div>
+
+          <h2 id="comprar-guardar" className="img-above">Cómo comprarlo y conservarlo en el refrigerador</h2>
 
           <p>
             El cottage está en la sección de lácteos del supermercado, generalmente cerca de la ricota y el requesón. La oferta de marcas ha crecido bastante — hoy se consigue versión entera, light y hasta con sabores, como hierbas.

@@ -241,7 +241,19 @@ export default function CottageCheeseEn() {
           </p>
 
           {/* RICOTTA DIFF */}
-          <h2 id="ricotta-diff">Cottage cheese vs. ricotta</h2>
+          <div className="h2-img-block">
+            <img
+              src="https://images.pexels.com/photos/543733/pexels-photo-543733.jpeg?auto=compress&cs=tinysrgb&w=760&h=380"
+              alt="Cheese platter with assorted cheeses, olives, and crackers — comparing fresh cheeses"
+              className="blog-inline-img"
+              width="760"
+              height="380"
+              loading="lazy"
+            />
+            <p className="blog-img-credit">Photo: Foodie Factor / Pexels</p>
+          </div>
+
+          <h2 id="ricotta-diff" className="img-above">Cottage cheese vs. ricotta</h2>
 
           <p>
             The mix-up makes sense: both are white, fresh, and sold in nearly identical tubs in the dairy aisle. But they start from different places.
@@ -308,7 +320,19 @@ export default function CottageCheeseEn() {
           </p>
 
           {/* BUYING AND STORING */}
-          <h2 id="buying-storing">How to buy and store cottage cheese</h2>
+          <div className="h2-img-block">
+            <img
+              src="https://images.pexels.com/photos/20489330/pexels-photo-20489330.jpeg?auto=compress&cs=tinysrgb&w=760&h=380"
+              alt="Dairy aisle shelves stocked with assorted cheese and yogurt products"
+              className="blog-inline-img"
+              width="760"
+              height="380"
+              loading="lazy"
+            />
+            <p className="blog-img-credit">Photo: fajri nugroho / Pexels</p>
+          </div>
+
+          <h2 id="buying-storing" className="img-above">How to buy and store cottage cheese</h2>
 
           <p>
             Cottage cheese lives in the dairy aisle, usually near sour cream and ricotta. The variety has exploded in the last few years — full-fat, low-fat, fat-free, and flavored options like chive or everything-bagel seasoning.

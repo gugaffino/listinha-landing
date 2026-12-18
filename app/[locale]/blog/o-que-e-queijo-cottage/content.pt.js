@@ -241,7 +241,19 @@ export default function QueijoCottagePt() {
           </p>
 
           {/* RICOTA DIFERENCA */}
-          <h2 id="ricota-diferenca">Cottage ou ricota: qual a diferença</h2>
+          <div className="h2-img-block">
+            <img
+              src="https://images.pexels.com/photos/543733/pexels-photo-543733.jpeg?auto=compress&cs=tinysrgb&w=760&h=380"
+              alt="Tábua com queijos variados, azeitonas e biscoitos — comparação de queijos frescos"
+              className="blog-inline-img"
+              width="760"
+              height="380"
+              loading="lazy"
+            />
+            <p className="blog-img-credit">Foto: Foodie Factor / Pexels</p>
+          </div>
+
+          <h2 id="ricota-diferenca" className="img-above">Cottage ou ricota: qual a diferença</h2>
 
           <p>
             A confusão é comum porque os dois são brancos, frescos e vendidos em potes parecidos na seção de laticínios. Mas a origem é diferente.
@@ -308,7 +320,19 @@ export default function QueijoCottagePt() {
           </p>
 
           {/* COMPRAR E GUARDAR */}
-          <h2 id="comprar-guardar">Como comprar e guardar na geladeira</h2>
+          <div className="h2-img-block">
+            <img
+              src="https://images.pexels.com/photos/20489330/pexels-photo-20489330.jpeg?auto=compress&cs=tinysrgb&w=760&h=380"
+              alt="Prateleiras de laticínios variados em supermercado — seção de queijos e iogurtes"
+              className="blog-inline-img"
+              width="760"
+              height="380"
+              loading="lazy"
+            />
+            <p className="blog-img-credit">Foto: fajri nugroho / Pexels</p>
+          </div>
+
+          <h2 id="comprar-guardar" className="img-above">Como comprar e guardar na geladeira</h2>
 
           <p>
             Cottage está na seção de laticínios do supermercado, geralmente perto da ricota e do requeijão. A oferta de marcas cresceu bastante — hoje dá pra achar versão integral, light e até sabores (com ervas, por exemplo).
