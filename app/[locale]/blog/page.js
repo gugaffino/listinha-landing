@@ -1527,6 +1527,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'o-que-e-queijo-cottage',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'Queijo cottage: o que é, diferença da ricota e proteína',
+      en: 'Cottage Cheese: Protein, Curds vs. Ricotta, How to Use It',
+      es: 'Queso cottage: qué es, diferencia con la ricota y proteína',
+    },
+    description: {
+      pt: 'Queijo cottage é feito do leite coalhado, não do soro. Veja a diferença da ricota, quanta proteína tem por porção, como usar na cozinha e onde comprar.',
+      en: 'Cottage cheese comes from curdled milk, not whey like ricotta. See the real protein numbers, small vs large curd, how to cook with it, and storage tips.',
+      es: 'El queso cottage se hace con leche cuajada, no con el suero como la ricota. Mira la diferencia real, cuánta proteína aporta y cómo usarlo en la cocina.',
+    },
+    img: 'https://images.pexels.com/photos/37377279/pexels-photo-37377279.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Mesa de madeira com pão, queijo cottage, ovos e leite',
+    date: '2026-12-18',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

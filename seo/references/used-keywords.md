@@ -1670,6 +1670,26 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 87. `o que é queijo cottage` → `/blog/o-que-e-queijo-cottage`
+
+- **Fonte primária:** ✓ CSV (vol 720, KD 24, Informational)
+- **Score:** 720 / 24 = 30
+- **Usada na página:** `/blog/o-que-e-queijo-cottage`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| o que é cottage | ✓ CSV (vol 720, KD 32) |
+| queijo cottage engorda | (inventado) |
+| queijo cottage substitui ricota | (inventado) |
+| queijo cottage proteína por porção | (inventado) |
+| queijo cottage como usar na cozinha | (inventado) |
+| queijo cottage caseiro receita | (inventado) |
+| queijo cottage onde comprar no brasil | (inventado) |
+| queijo cottage diferença requeijão | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Nenhuma primária de alto score sem uso no momento — próximo post deve revarrer `seo/blog-keywords.csv` por keywords ainda não marcadas acima.

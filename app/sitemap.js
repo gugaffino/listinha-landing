@@ -92,6 +92,7 @@ const BLOG_POSTS = [
   { slug: 'o-que-e-alcachofra', locales: ['pt', 'en', 'es'] },
   { slug: 'o-que-comprar-no-mercado', locales: ['pt', 'en', 'es'] },
   { slug: 'lista-de-compras-para-bebe', locales: ['pt', 'en', 'es'] },
+  { slug: 'o-que-e-queijo-cottage', locales: ['pt', 'en', 'es'] },
 ]
 
 export default function sitemap() {
