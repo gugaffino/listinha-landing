@@ -1546,6 +1546,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'o-que-e-ravioli',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'Ravioli: o que é, diferença do nhoque e como cozinhar',
+      en: 'Ravioli 101: What It Is, Fillings, and How to Cook It',
+      es: 'Ravioles: qué son, diferencia con el ñoqui y cómo cocinarlos',
+    },
+    description: {
+      pt: 'Ravioli é uma massa italiana recheada em formato quadrado. Veja a diferença do nhoque e do tortellini, os recheios mais comuns e como cozinhar sem grudar.',
+      en: 'Ravioli is Italian stuffed pasta sealed into squares or rounds. See how it differs from gnocchi and tortellini, the best fillings, and how to cook it well.',
+      es: 'Los ravioles son pasta italiana rellena y sellada en forma cuadrada o redonda. La diferencia con el ñoqui y el tortellini, y cómo cocinarlos sin que se rompan.',
+    },
+    img: 'https://images.pexels.com/photos/7489007/pexels-photo-7489007.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Ovos, farinha e rolo de macarrão sobre mesa de madeira',
+    date: '2026-12-21',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

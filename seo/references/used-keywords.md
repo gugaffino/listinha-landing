@@ -1690,6 +1690,25 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 88. `o que é ravioli` → `/blog/o-que-e-ravioli`
+
+- **Fonte primária:** ✓ CSV (vol 720, KD 7, Informational)
+- **Score:** 720 / 7 = 102.9
+- **Usada na página:** `/blog/o-que-e-ravioli`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| ravioli o que é | (inventado) |
+| ravioli recheio o que colocar | (inventado) |
+| ravioli fresco ou seco diferença | (inventado) |
+| como cozinhar ravioli | (inventado) |
+| molho para ravioli qual escolher | (inventado) |
+| ravioli congelado onde comprar | (inventado) |
+| diferença entre ravioli e nhoque | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Nenhuma primária de alto score sem uso no momento — próximo post deve revarrer `seo/blog-keywords.csv` por keywords ainda não marcadas acima.
