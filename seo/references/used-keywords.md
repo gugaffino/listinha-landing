@@ -1537,8 +1537,6 @@ Ao construir um cluster pra uma nova página:
 
 ### 80. `o que é nata` → `/blog/o-que-e-nata`
 
-- **Status:** RESERVADA. Post já escrito na branch `recuperado/o-que-e-nata`, aguardando publicação. Não escrever de novo
-
 - **Fonte primária:** ✓ CSV (vol 1.900, KD 26, Informational)
 - **Score:** 1900 / 26 = 73.1
 - **Usada na página:** `/blog/o-que-e-nata`
