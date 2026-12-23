@@ -1584,6 +1584,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'beneficios-do-camarao',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'Benefícios do camarão: nutrientes, calorias e colesterol',
+      en: 'Shrimp Benefits: Nutrition, Calories, and Cholesterol',
+      es: 'Beneficios del camarón: nutrientes, calorías y colesterol',
+    },
+    description: {
+      pt: 'Camarão tem 99 kcal e 24g de proteína a cada 100g, mas também colesterol e sódio altos. Veja os benefícios reais, quanto comer e como preparar sem fritura.',
+      en: 'Shrimp has about 99 calories and 24g of protein per 100g, plus more dietary cholesterol than most meats. Here is what the science says, and how to cook it well.',
+      es: 'El camarón tiene unas 99 kcal y 24g de proteína por 100g, pero también colesterol y sodio altos. Beneficios reales, cuánto comer y cómo cocinarlo sin fritura.',
+    },
+    img: 'https://images.pexels.com/photos/8352344/pexels-photo-8352344.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Camarões e peixes frescos sobre gelo em peixaria',
+    date: '2026-12-23',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

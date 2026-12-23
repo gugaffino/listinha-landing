@@ -95,6 +95,7 @@ const BLOG_POSTS = [
   { slug: 'o-que-e-queijo-cottage', locales: ['pt', 'en', 'es'] },
   { slug: 'o-que-e-ravioli', locales: ['pt', 'en', 'es'] },
   { slug: 'o-que-e-nata', locales: ['pt', 'en', 'es'] },
+  { slug: 'beneficios-do-camarao', locales: ['pt', 'en', 'es'] },
 ]
 
 export default function sitemap() {

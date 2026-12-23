@@ -1707,6 +1707,26 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 89. `beneficios do camarao` → `/blog/beneficios-do-camarao`
+
+- **Fonte primária:** ✓ CSV (vol 590, KD 7, Informational)
+- **Score:** 590 / 7 = 84.3
+- **Usada na página:** `/blog/beneficios-do-camarao`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| beneficios do camarão | ✓ CSV (vol 590, KD 19) |
+| beneficios camarão | ✓ CSV (vol 590, KD 21) |
+| camarão tem proteina | ✓ CSV (vol 720, KD 19) |
+| camarão calorias | (inventado) |
+| tipos de camarão | (inventado) |
+| camarão congelado como preparar | (inventado) |
+| camarão colesterol faz mal | (inventado) |
+| camarão cru ou cozido diferença | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Nenhuma primária de alto score sem uso no momento — próximo post deve revarrer `seo/blog-keywords.csv` por keywords ainda não marcadas acima.
