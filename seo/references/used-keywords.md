@@ -1727,6 +1727,22 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 90. `leite de coco é saudável` → `/blog/leite-de-coco-e-saudavel`
+
+- **Fonte primária:** ✓ CSV (vol 880, KD 11, Informational)
+- **Score:** 880 / 11 = 80
+- **Usada na página:** `/blog/leite-de-coco-e-saudavel`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| beneficios do leite de coco | ✓ CSV (vol 720, KD 19) |
+| leite de coco engorda | (inventado) |
+| leite de coco como usar na cozinha | (inventado) |
+| leite de coco caseiro ou industrializado diferença | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Nenhuma primária de alto score sem uso no momento — próximo post deve revarrer `seo/blog-keywords.csv` por keywords ainda não marcadas acima.

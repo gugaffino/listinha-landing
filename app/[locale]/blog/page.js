@@ -1603,6 +1603,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'leite-de-coco-e-saudavel',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'Leite de coco é saudável: benefícios, calorias e uso',
+      en: 'Is Coconut Milk Healthy? Calories, Benefits, and Uses',
+      es: 'Leche de coco: ¿es saludable? Beneficios y calorías',
+    },
+    description: {
+      pt: 'Leite de coco tem ferro, potássio e gordura boa (MCT), mas é calórico e rico em gordura saturada. Veja o que a ciência confirma e como usar com moderação.',
+      en: 'Coconut milk has iron, potassium, and good fat (MCT), but it is high in calories and saturated fat. What the research actually says, and how to use it well.',
+      es: 'La leche de coco tiene hierro, potasio y grasa buena (MCT), pero es calórica y alta en grasa saturada. Qué dice la ciencia y cómo usarla con moderación.',
+    },
+    img: 'https://images.pexels.com/photos/4294735/pexels-photo-4294735.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Leite de coco fresco em jarra de vidro ao lado de coco ralado e metades de coco',
+    date: '2026-12-25',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
