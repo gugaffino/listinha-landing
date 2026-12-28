@@ -1622,6 +1622,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'beneficios-do-figado-de-boi',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'Benefícios do fígado de boi: nutrientes, riscos e preparo',
+      en: 'Beef Liver Benefits: Nutrients, Risks, and How to Cook It',
+      es: 'Beneficios del hígado de res: nutrientes y riesgos',
+    },
+    description: {
+      pt: 'Fígado de boi é um dos cortes mais baratos e com mais ferro, vitamina A e B12 do mercado. Veja benefícios reais, riscos do excesso e como preparar sem amargor.',
+      en: 'Beef liver is one of the cheapest cuts around, loaded with iron, vitamin A, and B12. Real benefits, the risks of overdoing it, and how to cook it well.',
+      es: 'El hígado de res es de los cortes más baratos con más hierro, vitamina A y B12. Beneficios reales, riesgos del exceso y cómo prepararlo sin sabor amargo.',
+    },
+    img: 'https://images.pexels.com/photos/618775/pexels-photo-618775.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Corte de carne bovina crua temperada sobre tábua de madeira',
+    date: '2026-12-28',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

@@ -1743,6 +1743,26 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 91. `benefícios do fígado de boi` → `/blog/beneficios-do-figado-de-boi`
+
+- **Fonte primária:** ✓ CSV (vol 2.400, KD 31, Informational)
+- **Score:** 2400 / 31 = 77.4
+- **Usada na página:** `/blog/beneficios-do-figado-de-boi`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| beneficios do figado de boi | ✓ CSV (vol 1.900, KD 30) |
+| figado de boi beneficios | ✓ CSV (vol 880, KD 23) |
+| figado bovino beneficios | ✓ CSV (vol 880, KD 23) |
+| benefícios do figado bovino | ✓ CSV (vol 880, KD 29) |
+| benefícios do fígado | ✓ CSV (vol 720, KD 25) |
+| fígado de boi benefícios | ✓ CSV (vol 720, KD 24) |
+| beneficios do figado bovino | ✓ CSV (vol 590, KD 25) |
+| benefícios do fígado de boi | ✓ CSV (vol 590, KD 28) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Nenhuma primária de alto score sem uso no momento — próximo post deve revarrer `seo/blog-keywords.csv` por keywords ainda não marcadas acima.
