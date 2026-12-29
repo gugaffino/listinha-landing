@@ -1374,8 +1374,6 @@ Ao construir um cluster pra uma nova página:
 
 ### 72. `pescetariano` → `/blog/pescetariano`
 
-- **Status:** RESERVADA. Post já escrito na branch `recuperado/pescetariano`, aguardando publicação. Não escrever de novo
-
 - **Fonte primária:** ✓ CSV (vol 2.900, KD 28, Informational)
 - **Score:** 2900 / 28 = 103.6
 - **Usada na página:** `/blog/pescetariano`

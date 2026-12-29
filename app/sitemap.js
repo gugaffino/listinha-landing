@@ -98,6 +98,7 @@ const BLOG_POSTS = [
   { slug: 'beneficios-do-camarao', locales: ['pt', 'en', 'es'] },
   { slug: 'leite-de-coco-e-saudavel', locales: ['pt', 'en', 'es'] },
   { slug: 'beneficios-do-figado-de-boi', locales: ['pt', 'en', 'es'] },
+  { slug: 'pescetariano', locales: ['pt', 'en', 'es'] },
 ]
 
 export default function sitemap() {
