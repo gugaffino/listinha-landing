@@ -1761,6 +1761,26 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 92. `milho é` → `/blog/o-que-e-milho`
+
+- **Fonte primária:** ✓ CSV (vol 2.400, KD 32, Informational)
+- **Score:** 2400 / 32 = 75
+- **Usada na página:** `/blog/o-que-e-milho`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| benefícios do milho | ✓ CSV (vol 1.300, KD 25) |
+| farinha de milho engorda | ✓ CSV (vol 1.600, KD 25) |
+| semola de milho | ✓ CSV (vol 720, KD 16) |
+| milho nutrientes | (inventado) |
+| milho é carboidrato ou proteína | (inventado) |
+| milho enlatado ou fresco qual é melhor | (inventado) |
+| milho verde como escolher | (inventado) |
+| milho faz mal | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Nenhuma primária de alto score sem uso no momento — próximo post deve revarrer `seo/blog-keywords.csv` por keywords ainda não marcadas acima.

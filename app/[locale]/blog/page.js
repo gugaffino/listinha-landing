@@ -1660,6 +1660,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'o-que-e-milho',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'Milho é fruta, verdura ou cereal? A resposta direta',
+      en: 'Is Corn a Fruit, Vegetable, or Grain? The Direct Answer',
+      es: '¿El maíz es fruta, verdura o cereal? La respuesta directa',
+    },
+    description: {
+      pt: 'Milho é fruto na botânica, vira verdura quando colhido verde e cereal quando seco e moído. Entenda a classificação, os nutrientes e como usar na cozinha.',
+      en: 'Corn is a fruit in botany, gets treated as a vegetable when picked fresh, and counts as a grain once it dries and gets milled. The real classification, nutrition, and how to use it.',
+      es: 'El maíz es una fruta según la botánica, se trata como verdura cuando está fresco y como cereal cuando se seca y se muele. La clasificación real, sus nutrientes y cómo usarlo.',
+    },
+    img: 'https://images.pexels.com/photos/21287734/pexels-photo-21287734.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Espigas de milho amarelas frescas, ainda com palha, em close-up',
+    date: '2026-12-30',
+    dateLabel: 'Dez 2026',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {
