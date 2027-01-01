@@ -1781,6 +1781,24 @@ Ao construir um cluster pra uma nova página:
 
 ---
 
+### 93. `beneficios do repolho roxo` → `/blog/beneficios-do-repolho-roxo`
+
+- **Fonte primária:** ✓ CSV (vol 1.300, KD 16, Informational)
+- **Score:** 1300 / 16 = 81.25
+- **Usada na página:** `/blog/beneficios-do-repolho-roxo`
+- **Cluster:**
+
+| Keyword secundária | Fonte |
+|---|---|
+| benefícios do repolho roxo | ✓ CSV (vol 1.900, KD 28) |
+| repolho roxo benefícios | ✓ CSV (vol 1.900, KD 29) |
+| repolho tem carboidrato | ✓ CSV (vol 880, KD 22) |
+| repolho roxo para que serve | (inventado) |
+| repolho roxo cru ou refogado qual é melhor | (inventado) |
+| repolho roxo como guardar em casa | (inventado) |
+
+---
+
 ## Primárias disponíveis (não usadas ainda)
 
 Nenhuma primária de alto score sem uso no momento — próximo post deve revarrer `seo/blog-keywords.csv` por keywords ainda não marcadas acima.

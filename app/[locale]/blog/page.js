@@ -1679,6 +1679,25 @@ const posts = [
     dateLabel: 'Dez 2026',
     locales: ['pt', 'en', 'es'],
   },
+  {
+    slug: 'beneficios-do-repolho-roxo',
+    tag: { pt: 'Ingredientes', en: 'Ingredients', es: 'Ingredientes' },
+    title: {
+      pt: 'Benefícios do repolho roxo: nutrientes, uso e como guardar',
+      en: 'Red Cabbage Benefits: Nutrients, Uses, and Storage',
+      es: 'Beneficios del repollo morado: nutrientes, uso y guardado',
+    },
+    description: {
+      pt: 'Repolho roxo tem antocianinas, vitamina C e fibra. Veja os benefícios reais, se é melhor cru ou refogado, como usar na cozinha e como guardar sem murchar.',
+      en: 'Red cabbage is loaded with anthocyanins, vitamin C, and fiber. See the real benefits, whether raw or cooked is better, how to use it, and how to store it.',
+      es: 'El repollo morado tiene antocianinas, vitamina C y fibra. Descubre los beneficios reales, si es mejor crudo o cocido, cómo usarlo en la cocina y conservarlo.',
+    },
+    img: 'https://images.pexels.com/photos/37321079/pexels-photo-37321079.jpeg?auto=compress&cs=tinysrgb&w=800&h=480&fit=crop',
+    imgAlt: 'Banca de feira com vegetais frescos e coloridos',
+    date: '2027-01-01',
+    dateLabel: 'Jan 2027',
+    locales: ['pt', 'en', 'es'],
+  },
 ]
 
 export default async function BlogPage({ params }) {

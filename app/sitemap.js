@@ -100,6 +100,7 @@ const BLOG_POSTS = [
   { slug: 'beneficios-do-figado-de-boi', locales: ['pt', 'en', 'es'] },
   { slug: 'pescetariano', locales: ['pt', 'en', 'es'] },
   { slug: 'o-que-e-milho', locales: ['pt', 'en', 'es'] },
+  { slug: 'beneficios-do-repolho-roxo', locales: ['pt', 'en', 'es'] },
 ]
 
 export default function sitemap() {
